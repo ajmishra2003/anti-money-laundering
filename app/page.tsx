@@ -38,7 +38,7 @@ export default function Home() {
       description:
         "Build a clearer understanding of your customers through structured identity verification and due diligence processes.",
       image:
-        "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=85",
+        "images/home/customer.jpg",
       icon: Fingerprint,
     },
     {
@@ -47,7 +47,7 @@ export default function Home() {
       description:
         "Support customer screening processes with practical checks and organised customer information.",
       image:
-        "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=85",
+        "images/home/screening.jpg",
       icon: ScanSearch,
     },
     {
@@ -56,7 +56,7 @@ export default function Home() {
       description:
         "Identify, understand and document potential risks through a structured risk assessment approach.",
       image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85",
+        "images/home/risk.jpg",
       icon: ChartNoAxesCombined,
     },
     {
@@ -65,7 +65,7 @@ export default function Home() {
       description:
         "Develop and maintain practical AML/CTF frameworks that align with your business operations.",
       image:
-        "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85",
+        "images/home/alm.jpg",
       icon: FileCheck2,
     },
     {
@@ -74,7 +74,7 @@ export default function Home() {
       description:
         "Keep important compliance records organised and make reporting processes easier to manage.",
       image:
-        "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1000&q=85",
+        "images/home/reporting.jpg",
       icon: FileText,
     },
     {
@@ -83,7 +83,7 @@ export default function Home() {
       description:
         "Get practical assistance to manage ongoing compliance responsibilities with greater confidence.",
       image:
-        "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85",
+        "images/home/hero.jpg",
       icon: Users,
     },
   ];
@@ -94,7 +94,7 @@ export default function Home() {
       description:
         "Practical compliance support for property professionals.",
       image:
-        "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=85",
+        "images/home/estate.jpg",
       icon: Building2,
     },
     {
@@ -102,7 +102,7 @@ export default function Home() {
       description:
         "Organised processes for accounting and financial services.",
       image:
-        "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=85",
+        "images/home/complexity.jpg",
       icon: ChartNoAxesCombined,
     },
     {
@@ -110,7 +110,7 @@ export default function Home() {
       description:
         "Support for client verification and ongoing obligations.",
       image:
-        "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=85",
+        "images/home/legal.jpg",
       icon: Scale,
     },
     {
@@ -118,7 +118,7 @@ export default function Home() {
       description:
         "Structured processes for complex customer relationships.",
       image:
-        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85",
+        "images/home/trust.jpg",
       icon: Landmark,
     },
   ];
@@ -313,7 +313,7 @@ export default function Home() {
 
             <div className="relative overflow-hidden rounded-[2rem] bg-slate-200 shadow-2xl shadow-blue-950/15">
               <Image
-                src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85"
+                src="images/home/hero.jpg"
                 alt="Professionals collaborating in a modern office"
                 width={1200}
                 height={1400}
