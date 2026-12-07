@@ -3,59 +3,85 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { AnimatePresence, motion } from "framer-motion";
 import {
-  ArrowUpRight,
+  ShieldCheck,
+  Search,
+  FileCheck,
+  ClipboardCheck,
+  FolderCheck,
+  Users,
   ChevronDown,
   Menu,
-  ShieldCheck,
   X,
+  ArrowUpRight,
 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 
-type HeaderService = {
-  number: string | number;
-  title: string;
-  icon: LucideIcon;
-};
+const services = [
+  {
+    title: "Customer Due Diligence",
+    href: "/services/customer-due-diligence",
+    icon: ShieldCheck,
+  },
+  {
+    title: "Screening & Verification",
+    href: "/services/screening-verification",
+    icon: Search,
+  },
+  {
+    title: "Risk Assessment",
+    href: "/services/risk-assessment",
+    icon: FileCheck,
+  },
+  {
+    title: "AML/CTF Programs",
+    href: "/services/aml-ctf-programs",
+    icon: ClipboardCheck,
+  },
+  {
+    title: "Reporting & Record Keeping",
+    href: "/services/reporting-record-keeping",
+    icon: FolderCheck,
+  },
+  {
+    title: "Managed Compliance",
+    href: "/services/managed-compliance",
+    icon: Users,
+  },
+];
 
-type HeaderProps = {
-  services: HeaderService[];
-};
-
-export default function Header({ services }: HeaderProps) {
-  const [menuOpen, setMenuOpen] = useState(false);
+export default function Header() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
 
-  const navItems = [
-    { label: "Home", href: "/" },
-    { label: "Services", href: "/services" },
-    { label: "About", href: "/about" },
-    { label: "Contact", href: "/contact" },
-  ];
+  const closeMenu = () => {
+    setMobileMenuOpen(false);
+    setServicesOpen(false);
+  };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/90 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
+    <header className="sticky top-0 z-50 w-full border-b border-slate-200/70 bg-white/95 backdrop-blur-xl">
+      <div className="mx-auto flex h-[82px] max-w-7xl items-center justify-between px-6 lg:px-10">
 
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-2">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#2563EB] text-white">
-            <ShieldCheck size={25} />
-          </div>
+        {/* LOGO */}
+        <Link
+          href="/"
+          onClick={closeMenu}
+          className="flex shrink-0 items-center gap-2"
+        >
 
-          <div>
-            <span className="block text-xl font-bold tracking-tight text-[#0F172A]">
-              AML<span className="text-[#2563EB]">SoftServe</span>
+          <div className="leading-tight">
+            <span className="block text-xl font-bold tracking-tight text-slate-900">
+              AML<span className="text-blue-600">SoftServe</span>
             </span>
-            <span className="text-[9px] font-semibold uppercase tracking-[0.24em] text-slate-500">
-              Compliance made practical
+            <span className="text-[10px] font-medium uppercase tracking-[2px] text-slate-500">
+              Compliance Solutions
             </span>
           </div>
         </Link>
 
-        {/* Desktop Navigation */}
+        {/* DESKTOP NAVIGATION */}
         <nav className="hidden items-center gap-8 lg:flex">
+
           <Link
             href="/"
             className="text-sm font-medium text-slate-700 transition hover:text-blue-600"
@@ -63,55 +89,56 @@ export default function Header({ services }: HeaderProps) {
             Home
           </Link>
 
-          {/* Services Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setServicesOpen(true)}
-            onMouseLeave={() => setServicesOpen(false)}
-          >
-            <button
-              type="button"
-              onClick={() => setServicesOpen(!servicesOpen)}
-              className="flex items-center gap-1 text-sm font-medium text-slate-700 transition hover:text-blue-600"
-            >
-              Services
-              <ChevronDown size={15} />
-            </button>
-
-            <AnimatePresence>
-              {servicesOpen && (
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: 10 }}
-                  className="absolute left-0 top-8 w-72 rounded-2xl border border-slate-100 bg-white p-3 shadow-2xl"
-                >
-                  {services.map((service) => {
-                    const Icon = service.icon;
-
-                    return (
-                      <Link
-                        key={service.number}
-                        href="/services"
-                        onClick={() => setServicesOpen(false)}
-                        className="flex items-center gap-3 rounded-xl p-3 text-sm text-slate-700 transition hover:bg-blue-50 hover:text-blue-700"
-                      >
-                        <Icon size={18} />
-                        {service.title}
-                      </Link>
-                    );
-                  })}
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
-
           <Link
             href="/about"
             className="text-sm font-medium text-slate-700 transition hover:text-blue-600"
           >
-            About
+            About Us
           </Link>
+
+          {/* SERVICES DROPDOWN */}
+          <div className="group relative py-7">
+            <Link
+              href="/services"
+              className="flex items-center gap-1.5 text-sm font-medium text-slate-700 transition hover:text-blue-600"
+            >
+              Services
+              <ChevronDown
+                size={15}
+                className="transition-transform duration-200 group-hover:rotate-180"
+              />
+            </Link>
+
+            <div className="invisible absolute left-0 top-[70px] w-[340px] translate-y-2 rounded-2xl border border-slate-100 bg-white p-3 opacity-0 shadow-[0_15px_50px_rgba(15,23,42,0.12)] transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+
+              <div className="mb-2 px-3 py-2">
+                <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+                  Our Services
+                </p>
+              </div>
+
+              {(services ?? []).map((service) => {
+                const Icon = service.icon;
+
+                return (
+                  <Link
+                    key={service.title}
+                    href={service.href}
+                    className="group/item flex items-center gap-3 rounded-xl px-3 py-3 transition hover:bg-blue-50"
+                  >
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-600 transition group-hover/item:bg-blue-600 group-hover/item:text-white">
+                      <Icon size={18} />
+                    </div>
+
+                    <span className="text-sm font-medium text-slate-700 transition group-hover/item:text-blue-600">
+                      {service.title}
+                    </span>
+                  </Link>
+                );
+              })}
+
+            </div>
+          </div>
 
           <Link
             href="/contact"
@@ -121,59 +148,121 @@ export default function Header({ services }: HeaderProps) {
           </Link>
         </nav>
 
-        {/* Desktop CTA */}
-        <Link
-          href="/contact"
-          className="hidden items-center gap-2 rounded-full bg-[#2563EB] px-6 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 lg:inline-flex"
-        >
-          Let&apos;s Talk
-          <ArrowUpRight size={17} />
-        </Link>
+        {/* DESKTOP CTA */}
+        <div className="hidden lg:block">
+          <Link
+            href="/contact"
+            className="group inline-flex items-center gap-2 rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
+          >
+            Get in Touch
+            <ArrowUpRight
+              size={16}
+              className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+            />
+          </Link>
+        </div>
 
-        {/* Mobile Menu Button */}
+        {/* MOBILE MENU BUTTON */}
         <button
           type="button"
-          onClick={() => setMenuOpen(!menuOpen)}
-          className="rounded-lg p-2 text-[#0F172A] lg:hidden"
-          aria-label="Toggle navigation"
-          aria-expanded={menuOpen}
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={mobileMenuOpen}
+          className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-800 transition hover:bg-slate-50 lg:hidden"
         >
-          {menuOpen ? <X size={25} /> : <Menu size={25} />}
+          {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
       </div>
 
-      {/* Mobile Navigation */}
-      <AnimatePresence>
-        {menuOpen && (
-          <motion.nav
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            className="overflow-hidden border-t border-slate-100 bg-white lg:hidden"
-          >
-            <div className="flex flex-col gap-1 px-6 py-5">
-              {navItems.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setMenuOpen(false)}
-                  className="rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-blue-50"
-                >
-                  {item.label}
-                </Link>
-              ))}
+      {/* MOBILE NAVIGATION */}
+      <div
+        className={`overflow-hidden border-t border-slate-100 bg-white transition-all duration-300 lg:hidden ${
+          mobileMenuOpen
+            ? "max-h-[750px] opacity-100"
+            : "max-h-0 border-transparent opacity-0"
+        }`}
+      >
+        <nav className="mx-auto flex max-w-7xl flex-col px-6 py-5">
 
-              <Link
-                href="/contact"
-                onClick={() => setMenuOpen(false)}
-                className="mt-2 rounded-full bg-[#2563EB] px-5 py-3 text-center text-sm font-semibold text-white"
-              >
-                Let's Talk
-              </Link>
+          <Link
+            href="/"
+            onClick={closeMenu}
+            className="border-b border-slate-100 py-4 text-sm font-medium text-slate-700"
+          >
+            Home
+          </Link>
+
+          <Link
+            href="/about"
+            onClick={closeMenu}
+            className="border-b border-slate-100 py-4 text-sm font-medium text-slate-700"
+          >
+            About Us
+          </Link>
+
+          {/* MOBILE SERVICES */}
+          <div className="border-b border-slate-100">
+            <button
+              type="button"
+              onClick={() => setServicesOpen(!servicesOpen)}
+              aria-expanded={servicesOpen}
+              className="flex w-full items-center justify-between py-4 text-sm font-medium text-slate-700"
+            >
+              Services
+              <ChevronDown
+                size={17}
+                className={`transition-transform duration-200 ${
+                  servicesOpen ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+
+            <div
+              className={`grid transition-all duration-300 ${
+                servicesOpen
+                  ? "grid-rows-[1fr] pb-3 opacity-100"
+                  : "grid-rows-[0fr] opacity-0"
+              }`}
+            >
+              <div className="overflow-hidden">
+                {(services ?? []).map((service) => {
+                  const Icon = service.icon;
+
+                  return (
+                    <Link
+                      key={service.title}
+                      href={service.href}
+                      onClick={closeMenu}
+                      className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm text-slate-600 transition hover:bg-blue-50 hover:text-blue-600"
+                    >
+                      <Icon size={17} />
+                      {service.title}
+                    </Link>
+                  );
+                })}
+              </div>
             </div>
-          </motion.nav>
-        )}
-      </AnimatePresence>
+          </div>
+
+          <Link
+            href="/contact"
+            onClick={closeMenu}
+            className="border-b border-slate-100 py-4 text-sm font-medium text-slate-700"
+          >
+            Contact
+          </Link>
+
+          <Link
+            href="/contact"
+            onClick={closeMenu}
+            className="mt-5 flex items-center justify-center gap-2 rounded-full bg-blue-600 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-blue-700"
+          >
+            Get in Touch
+            <ArrowUpRight size={16} />
+          </Link>
+
+        </nav>
+      </div>
     </header>
   );
 }

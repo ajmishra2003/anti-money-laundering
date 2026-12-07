@@ -15,8 +15,6 @@ import {
   ClipboardCheck,
   Building2,
   CheckCircle2,
-  Menu,
-  X,
   ChevronDown,
   LockKeyhole,
   Users,
@@ -28,12 +26,9 @@ import {
   Fingerprint,
   Scale,
   Landmark,
-  Sparkles,
 } from "lucide-react";
 
 export default function Home() {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
 
   const services = [
@@ -915,43 +910,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="px-6 pb-24 md:px-10 md:pb-28">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-[#2563EB] px-7 py-16 text-white md:px-16 md:py-20">
-
-          <div className="absolute -right-20 -top-40 h-96 w-96 rounded-full border border-white/10" />
-          <div className="absolute -right-5 -top-24 h-72 w-72 rounded-full border border-white/10" />
-
-          <div className="relative flex flex-col items-start justify-between gap-10 lg:flex-row lg:items-center">
-
-            <div className="max-w-2xl">
-              <p className="mb-5 text-sm font-semibold uppercase tracking-[0.18em] text-blue-100">
-                Take the next step
-              </p>
-
-              <h2 className="text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
-                Make your compliance journey simpler.
-              </h2>
-
-              <p className="mt-5 max-w-xl leading-8 text-blue-100">
-                Let&apos;s discuss your business and find a practical
-                approach to managing your AML/CTF responsibilities.
-              </p>
-            </div>
-
-            <Link
-              href="/contact"
-              className="group inline-flex shrink-0 items-center gap-3 rounded-full bg-white px-7 py-4 text-sm font-semibold text-[#2563EB] transition hover:-translate-y-1 hover:bg-blue-50"
-            >
-              Get in touch
-              <ArrowRight
-                size={18}
-                className="transition-transform group-hover:translate-x-1"
-              />
-            </Link>
-          </div>
-        </div>
-      </section>
 
     </main>
   );
