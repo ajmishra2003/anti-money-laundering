@@ -64,11 +64,12 @@ export default function AboutPage() {
   return (
     <main className="overflow-hidden bg-[#FDFDFD] text-[#0F172A]">
 
-      {/* HERO SECTION */}
-<section className="relative overflow-hidden px-5 pb-16 pt-20 sm:px-8 sm:pb-20 sm:pt-24 md:px-10 md:pb-24 md:pt-28 lg:pt-32">
+     
+{/* HERO SECTION */}
+<section className="relative overflow-hidden px-5 pb-20 pt-16 sm:px-8 sm:pb-24 sm:pt-20 md:px-10 md:pb-28 md:pt-24 lg:pt-28">
   <div className="mx-auto max-w-7xl">
 
-    {/* Hero Text */}
+    {/* HERO TEXT */}
     <motion.div
       initial="hidden"
       animate="visible"
@@ -80,15 +81,15 @@ export default function AboutPage() {
       }}
     >
       <motion.div variants={fadeUp}>
-        <span className="inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-[#2563EB] sm:text-xs">
-          <span className="h-px w-7 bg-[#2563EB]" />
+        <span className="inline-flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#2563EB] sm:text-xs sm:tracking-[0.2em]">
+          <span className="h-px w-6 bg-[#2563EB] sm:w-7" />
           About AML SoftServe
         </span>
       </motion.div>
 
       <motion.h1
         variants={fadeUp}
-        className="mt-7 max-w-5xl text-[clamp(2.5rem,7vw,5.5rem)] font-semibold leading-[1.08] tracking-[-0.045em]"
+        className="mt-6 max-w-5xl text-[clamp(2.25rem,7vw,5.5rem)] font-semibold leading-[1.08] tracking-[-0.045em] sm:mt-7"
       >
         Making compliance
         <span className="block text-[#2563EB]">
@@ -97,12 +98,12 @@ export default function AboutPage() {
         More manageable.
       </motion.h1>
 
-      {/* Description and Link */}
+      {/* DESCRIPTION AND LINK */}
       <motion.div
         variants={fadeUp}
-        className="mt-8 flex flex-col gap-6 border-t border-slate-200 pt-6 md:mt-10 md:flex-row md:items-end md:justify-between"
+        className="mt-7 flex flex-col gap-6 border-t border-slate-200 pt-6 sm:mt-9 md:flex-row md:items-end md:justify-between md:gap-10"
       >
-        <p className="max-w-xl text-sm leading-7 text-slate-600 sm:text-base sm:leading-8 md:text-lg">
+        <p className="max-w-xl text-sm leading-7 text-slate-600 sm:text-base sm:leading-8 lg:text-lg">
           We help businesses navigate AML/CTF responsibilities with
           practical guidance, thoughtful solutions and a clear approach
           to compliance.
@@ -112,22 +113,24 @@ export default function AboutPage() {
           href="/contact"
           className="group inline-flex w-fit shrink-0 items-center gap-3 text-sm font-semibold text-[#0F172A] transition-colors hover:text-[#2563EB]"
         >
-          Let &apos;s talk about your needs
-          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 transition-all group-hover:border-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white">
+          <span>Let&apos;s talk about your needs</span>
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-slate-300 transition-all group-hover:border-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white">
             <ArrowUpRight size={18} />
           </span>
         </Link>
       </motion.div>
     </motion.div>
 
-    {/* Hero Image */}
+    {/* HERO IMAGE */}
     <motion.div
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, delay: 0.4 }}
-      className="relative mt-12 sm:mt-14 md:mt-16"
+      className="relative mt-10 sm:mt-14 md:mt-16"
     >
-      <div className="relative h-[260px] overflow-hidden rounded-xl sm:h-[340px] sm:rounded-2xl md:h-[440px] lg:h-[520px]">
+      <div className="relative h-[280px] overflow-hidden rounded-xl sm:h-[360px] sm:rounded-2xl md:h-[430px] lg:h-[520px]">
+
+        {/* BACKGROUND IMAGE */}
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
@@ -136,23 +139,27 @@ export default function AboutPage() {
           }}
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0F172A]/75 via-[#0F172A]/30 to-transparent" />
+        {/* IMAGE OVERLAY */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0F172A]/80 via-[#0F172A]/40 to-[#0F172A]/10" />
 
-        <div className="absolute bottom-6 left-5 max-w-[270px] text-white sm:bottom-8 sm:left-8 sm:max-w-sm md:bottom-12 md:left-12">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-200 sm:text-xs">
-            Our perspective
-          </p>
+        {/* IMAGE CONTENT */}
+        <div className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-8 md:p-12">
+          <div className="max-w-[280px] sm:max-w-md md:max-w-xl">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-200 sm:text-xs">
+              Our perspective
+            </p>
 
-          <p className="mt-3 text-xl font-medium leading-snug sm:text-2xl md:text-4xl">
-            Compliance should support your business, not slow it down.
-          </p>
+            <p className="mt-3 text-xl font-medium leading-snug sm:text-2xl md:text-3xl lg:text-4xl">
+              Compliance should support your business, not slow it down.
+            </p>
+          </div>
         </div>
       </div>
 
-      {/* Floating Card - Hidden on Small Screens */}
-      <div className="absolute -bottom-5 right-6 hidden rounded-xl bg-[#2563EB] p-5 text-white shadow-xl sm:block md:right-10 md:p-6 lg:-bottom-6 lg:right-12">
-        <ShieldCheck size={28} strokeWidth={1.5} />
-        <p className="mt-3 text-sm font-semibold">
+      {/* FLOATING CARD */}
+      <div className="relative mx-4 -mt-5 flex items-center gap-3 rounded-xl bg-[#2563EB] p-4 text-white shadow-xl sm:absolute sm:-bottom-5 sm:right-6 sm:mx-0 sm:mt-0 sm:w-fit sm:p-5 md:right-10 lg:-bottom-6 lg:right-12 lg:p-6">
+        <ShieldCheck size={26} strokeWidth={1.5} className="shrink-0" />
+        <p className="text-sm font-semibold">
           Clarity in compliance
         </p>
       </div>
@@ -160,6 +167,7 @@ export default function AboutPage() {
 
   </div>
 </section>
+
 
       {/* INTRODUCTION SECTION */}
       <section className="bg-[#F1F5F9] px-6 py-20 md:px-10 md:py-28">
