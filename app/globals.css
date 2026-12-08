@@ -7,32 +7,33 @@
 }
 
 :root {
-  /* Brand Colors */
   --primary: #C94A2E;
-  --secondary: #213555;
-  --background: #FAF9F6;
+  --primary-hover: #A83C25;
 
-  /* Supporting Colors */
+  --secondary: #213555;
+
+  --background: #FAF9F6;
+  --surface: #F1EDE7;
+
   --heading: #213555;
   --text: #475569;
-  --white: #FFFFFF;
-  --light: #F1EEE8;
-  --border: #E5E0D8;
 
-  /* Hover Colors */
-  --primary-hover: #A93B25;
-  --secondary-hover: #172943;
+  --accent: #E58B76;
+  --white: #FFFFFF;
 }
 
 @theme inline {
   --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+
   --color-secondary: var(--secondary);
+
   --color-background: var(--background);
+  --color-surface: var(--surface);
+
   --color-heading: var(--heading);
   --color-text: var(--text);
+
+  --color-accent: var(--accent);
   --color-white: var(--white);
-  --color-light: var(--light);
-  --color-border: var(--border);
-  --color-primary-hover: var(--primary-hover);
-  --color-secondary-hover: var(--secondary-hover);
 }
