@@ -183,8 +183,8 @@ export default function ManagedCompliancePage() {
                 className="h-[300px] w-full rounded-xl object-cover sm:h-[420px]"
               />
 
-              <div className="absolute bottom-7 left-7 right-7 rounded-xl border border-white/60 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-9 sm:left-9 sm:right-9">
-                <div className="flex items-center gap-4">
+              <div className="absolute bottom-7 left-7 right-7 w-fit max-w-[calc(100%-3.5rem)] rounded-xl border border-white/60 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-9 sm:left-9 sm:right-9">
+                <div className="flex items-center gap-1">
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-[#2563EB]">
                     <ShieldCheck size={24} />
                   </div>
@@ -196,10 +196,6 @@ export default function ManagedCompliancePage() {
                       Guidance, reviews and ongoing assistance
                     </p>
                   </div>
-                  <CheckCircle2
-                    className="ml-auto shrink-0 text-[#2563EB]"
-                    size={23}
-                  />
                 </div>
               </div>
             </div>

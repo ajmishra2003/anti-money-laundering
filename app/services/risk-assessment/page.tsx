@@ -144,7 +144,7 @@ export default function RiskAssessmentPage() {
             </h1>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-600 md:text-lg">
-              Understand your organisation's exposure to money laundering
+              Understand your organisation&apos;s exposure to money laundering
               and terrorism financing risks. Identify relevant risk factors
               and develop practical controls that support your business.
             </p>
@@ -175,7 +175,7 @@ export default function RiskAssessmentPage() {
                   </span>
                 </div>
                 <p className="mt-2 text-sm leading-6 text-slate-500">
-                  Understand your organisation's risk exposure.
+                  Understand your organisation &apos;s risk exposure.
                 </p>
               </div>
 
@@ -209,7 +209,7 @@ export default function RiskAssessmentPage() {
 
               <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/65 via-transparent to-transparent" />
 
-              <div className="absolute bottom-6 left-6 right-6 rounded-xl border border-white/20 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-8 sm:left-8 sm:right-8">
+              <div className="absolute bottom-6 left-6 right-6 rounded-xl w-fit max-w-[calc(100%-3.5rem)] border border-white/20 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-8 sm:left-8 sm:right-8">
                 <div className="flex items-center gap-3">
                   <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-blue-50 text-[#2563EB]">
                     <ChartNoAxesCombined size={23} />
