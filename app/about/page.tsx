@@ -267,7 +267,7 @@ export default function AboutPage() {
 
             <Link
               href="/services"
-              className="mt-8 inline-flex items-center gap-3 border-b border-primary pb-2 text-sm font-semibold text-primary transition-all hover:gap-5"
+              className="mt-8 inline-flex items-center gap-3 bg-pri border-primary pb-2 text-sm font-semibold text-primary transition-all hover:gap-5"
             >
               Explore our services
               <ArrowRight size={17} />

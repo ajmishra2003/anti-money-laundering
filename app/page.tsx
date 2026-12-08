@@ -231,7 +231,7 @@ export default function Home() {
                 className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
               >
                 Talk to our team
-                <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
 
               <Link
@@ -239,7 +239,7 @@ export default function Home() {
                 className="inline-flex items-center gap-3 rounded-full border border-secondary/20 bg-white px-7 py-4 text-sm font-semibold text-secondary transition hover:border-primary hover:text-primary"
               >
                 Explore solutions
-                <ArrowUpRight size={18} />
+                <ArrowUpRight size={17} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
             </motion.div>
 

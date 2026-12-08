@@ -195,10 +195,7 @@ export default function ServicesPage() {
                 className="group inline-flex items-center gap-3 rounded-full bg-[#C94A2E] px-7 py-4 text-sm font-semibold text-white transition hover:opacity-90"
               >
                 Explore Our Services
-                <ArrowRight
-                  size={17}
-                  className="transition-transform group-hover:translate-x-1"
-                />
+                <ArrowUpRight size={17} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
 
               <Link
@@ -369,7 +366,7 @@ export default function ServicesPage() {
                     <div className="absolute inset-0 bg-gradient-to-t from-[#213555]/70 to-transparent" />
 
                     <span className="absolute bottom-5 left-6 text-sm font-semibold text-white">
-                      {service.number} / 06
+                      {service.number} 
                     </span>
 
                     <div className="absolute right-5 top-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#C94A2E] shadow-lg">
