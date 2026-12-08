@@ -5,16 +5,14 @@ import {
   ArrowUpRight,
   Mail,
   MapPin,
-
 } from "lucide-react";
 
 export default function Footer() {
-
   return (
-    <footer className="relative overflow-hidden bg-[#0F172A] text-white">
+    <footer className="relative overflow-hidden bg-[#213555] text-white">
       {/* Background Effects */}
-      <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-blue-600/20 blur-[120px]" />
-      <div className="pointer-events-none absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-blue-500/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-[#C94A2E]/20 blur-[120px]" />
+      <div className="pointer-events-none absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-[#E58B76]/10 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
 
@@ -22,28 +20,28 @@ export default function Footer() {
         <div className="border-b border-white/10 py-16 lg:py-20">
           <div className="grid items-center gap-10 lg:grid-cols-[1.3fr_0.7fr]">
             <div>
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-blue-300">
-                <span className="h-2 w-2 rounded-full bg-blue-400" />
-                Let &apos;s work together
+              <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#E58B76]/30 bg-[#C94A2E]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#E58B76]">
+                <span className="h-2 w-2 rounded-full bg-[#C94A2E]" />
+                Let&apos;s work together
               </span>
 
               <h2 className="max-w-2xl text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
                 Make compliance
-                <span className="text-blue-400"> simpler.</span>
+                <span className="text-[#E58B76]"> simpler.</span>
                 <br />
                 Make confidence stronger.
               </h2>
 
-              <p className="mt-6 max-w-xl text-base leading-8 text-slate-400">
+              <p className="mt-6 max-w-xl text-base leading-8 text-slate-300">
                 Take the next step towards smarter AML/CTF compliance.
-                Let &apos;s discuss how AML SoftServe can support your business.
+                Let&apos;s discuss how AML SoftServe can support your business.
               </p>
             </div>
 
             <div className="lg:justify-self-end">
               <Link
                 href="/contact"
-                className="group inline-flex items-center gap-4 rounded-full bg-[#2563EB] px-7 py-5 text-sm font-semibold text-white shadow-lg shadow-blue-950/30 transition duration-300 hover:-translate-y-1 hover:bg-blue-500"
+                className="group inline-flex items-center gap-4 rounded-full bg-[#C94A2E] px-7 py-5 text-sm font-semibold text-white shadow-lg shadow-[#213555]/30 transition duration-300 hover:-translate-y-1 hover:bg-[#A83C25]"
               >
                 Talk to our team
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition group-hover:translate-x-1">
@@ -51,7 +49,7 @@ export default function Footer() {
                 </span>
               </Link>
 
-              <p className="mt-5 text-sm text-slate-500">
+              <p className="mt-5 text-sm text-slate-300/70">
                 Practical support. Clear guidance. Better compliance.
               </p>
             </div>
@@ -64,23 +62,21 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-4">
             <Link href="/" className="inline-flex items-center gap-3">
-
               <div>
-                <span className="block text-xl font-bold  text-white">
-                  AML<span className="text-blue-400">SoftServe</span>
+                <span className="block text-xl font-bold text-white">
+                  AML<span className="text-[#E58B76]">SoftServe</span>
                 </span>
-                <span className="text-[9px] font-semibold uppercase tracking-[0.24em] text-slate-400">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.24em] text-slate-300/70">
                   Compliance made practical
                 </span>
               </div>
             </Link>
 
-            <p className="mt-6 max-w-sm text-sm leading-7 text-slate-400">
+            <p className="mt-6 max-w-sm text-sm leading-7 text-slate-300/80">
               Helping businesses navigate AML/CTF compliance with practical
               solutions, expert guidance and technology-driven support.
             </p>
-
-        </div>
+          </div>
 
           {/* Explore */}
           <div className="lg:col-span-2 lg:col-start-6">
@@ -88,11 +84,11 @@ export default function Footer() {
               Explore
             </h3>
 
-            <ul className="space-y-4 text-sm text-slate-400">
-              <li><Link href="/" className="transition hover:text-blue-400">Home</Link></li>
-              <li><Link href="/about" className="transition hover:text-blue-400">About Us</Link></li>
-              <li><Link href="/services" className="transition hover:text-blue-400">Our Services</Link></li>
-              <li><Link href="/contact" className="transition hover:text-blue-400">Contact</Link></li>
+            <ul className="space-y-4 text-sm text-slate-300/80">
+              <li><Link href="/" className="transition hover:text-[#E58B76]">Home</Link></li>
+              <li><Link href="/about" className="transition hover:text-[#E58B76]">About Us</Link></li>
+              <li><Link href="/services" className="transition hover:text-[#E58B76]">Our Services</Link></li>
+              <li><Link href="/contact" className="transition hover:text-[#E58B76]">Contact</Link></li>
             </ul>
           </div>
 
@@ -102,11 +98,11 @@ export default function Footer() {
               Services
             </h3>
 
-            <ul className="space-y-4 text-sm text-slate-400">
-              <li><Link href="/services" className="transition hover:text-blue-400">AML/CTF Compliance</Link></li>
-              <li><Link href="/services" className="transition hover:text-blue-400">Risk Assessment</Link></li>
-              <li><Link href="/services" className="transition hover:text-blue-400">Compliance Support</Link></li>
-              <li><Link href="/services" className="transition hover:text-blue-400">Training & Guidance</Link></li>
+            <ul className="space-y-4 text-sm text-slate-300/80">
+              <li><Link href="/services" className="transition hover:text-[#E58B76]">AML/CTF Compliance</Link></li>
+              <li><Link href="/services" className="transition hover:text-[#E58B76]">Risk Assessment</Link></li>
+              <li><Link href="/services" className="transition hover:text-[#E58B76]">Compliance Support</Link></li>
+              <li><Link href="/services" className="transition hover:text-[#E58B76]">Training & Guidance</Link></li>
             </ul>
           </div>
 
@@ -116,19 +112,19 @@ export default function Footer() {
               Get in touch
             </h3>
 
-            <ul className="space-y-5 text-sm text-slate-400">
+            <ul className="space-y-5 text-sm text-slate-300/80">
               <li className="flex items-start gap-3">
-                <Mail size={17} className="mt-0.5 shrink-0 text-blue-400" />
+                <Mail size={17} className="mt-0.5 shrink-0 text-[#E58B76]" />
                 <a
                   href="mailto:info@amlsoftserve.com.au"
-                  className="break-all transition hover:text-blue-400"
+                  className="break-all transition hover:text-[#E58B76]"
                 >
                   info@amlsoftserve.com.au
                 </a>
               </li>
 
               <li className="flex items-start gap-3">
-                <MapPin size={17} className="mt-0.5 shrink-0 text-blue-400" />
+                <MapPin size={17} className="mt-0.5 shrink-0 text-[#E58B76]" />
                 <span>Australia</span>
               </li>
             </ul>
@@ -136,7 +132,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col gap-5 border-t border-white/10 py-7 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-5 border-t border-white/10 py-7 text-sm text-slate-300/60 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © 2026 AML SoftServe. All rights reserved.
           </p>
@@ -152,7 +148,7 @@ export default function Footer() {
 
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 font-medium text-blue-400 transition hover:text-blue-300"
+              className="inline-flex items-center gap-2 font-medium text-[#E58B76] transition hover:text-white"
             >
               Get in touch
               <ArrowRight size={15} />

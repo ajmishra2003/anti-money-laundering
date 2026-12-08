@@ -16,7 +16,6 @@ import {
   Building2,
 } from "lucide-react";
 
-
 const values = [
   {
     number: "01",
@@ -62,186 +61,165 @@ const fadeUp = {
 
 export default function AboutPage() {
   return (
-    <main className="overflow-hidden bg-[#FDFDFD] text-[#0F172A]">
+    <main className="overflow-hidden bg-background text-secondary">
 
+      {/* ABOUT HERO SECTION */}
+      <section className="relative overflow-hidden bg-background px-5 py-16 sm:px-8 sm:py-20 md:px-10 lg:py-24">
 
+        {/* BACKGROUND DECORATION */}
+        <div className="pointer-events-none absolute -right-40 top-10 h-96 w-96 rounded-full bg-primary/10 blur-3xl" />
+        <div className="pointer-events-none absolute -left-40 bottom-0 h-72 w-72 rounded-full bg-secondary/10 blur-3xl" />
 
-{/* HERO SECTION */}
+        <div className="relative mx-auto max-w-7xl">
+          <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
 
-{/* ABOUT HERO SECTION */}
-<section className="relative overflow-hidden bg-[#FDFDFD] px-5 py-16 sm:px-8 sm:py-20 md:px-10 lg:py-24">
+            {/* LEFT CONTENT */}
+            <motion.div
+              initial={{ opacity: 0, x: -25 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              className="relative z-10"
+            >
 
-  {/* BACKGROUND DECORATION */}
-  <div className="pointer-events-none absolute -right-40 top-10 h-96 w-96 rounded-full bg-blue-100/50 blur-3xl" />
-  <div className="pointer-events-none absolute -left-40 bottom-0 h-72 w-72 rounded-full bg-blue-50 blur-3xl" />
-
-  <div className="relative mx-auto max-w-7xl">
-
-    <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
-
-      {/* LEFT CONTENT */}
-      <motion.div
-        initial={{ opacity: 0, x: -25 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.8 }}
-        className="relative z-10"
-      >
-
-        {/* BADGE */}
-        <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50/80 px-4 py-2">
-          <span className="h-2 w-2 rounded-full bg-[#2563EB]" />
-          <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#2563EB] sm:text-xs">
-            About AML SoftServe
-          </span>
-        </div>
-
-        {/* HEADING */}
-        <h1 className="max-w-2xl text-[clamp(2.7rem,5.2vw,4.7rem)] font-semibold leading-[1.08] tracking-[-0.055em] text-[#0F172A]">
-          Making compliance
-          <span className="block text-[#2563EB]">
-            clearer and simpler.
-          </span>
-        </h1>
-
-        {/* DESCRIPTION */}
-        <p className="mt-7 max-w-xl text-sm leading-7 text-slate-600 sm:text-base sm:leading-8">
-          We help businesses navigate AML/CTF responsibilities
-          with practical guidance, thoughtful solutions and
-          a clear approach to compliance. Our focus is on making
-          compliance easier to understand and manage.
-        </p>
-
-        {/* BUTTONS */}
-        <div className="mt-8 flex flex-wrap items-center gap-4">
-
-          <Link
-            href="/contact"
-            className="group inline-flex items-center gap-3 rounded-full bg-[#2563EB] px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700"
-          >
-            Talk to our team
-            <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
-          </Link>
-
-          <Link
-            href="/services"
-            className="group inline-flex items-center gap-3 rounded-full border border-slate-300 bg-white px-7 py-4 text-sm font-semibold text-[#0F172A] transition-all duration-300 hover:border-[#2563EB] hover:text-[#2563EB]"
-          >
-            Explore services
-            <ArrowUpRight size={17} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
-          </Link>
-
-        </div>
-
-        {/* BENEFITS */}
-        <div className="mt-10 border-t border-slate-200 pt-7">
-
-          <div className="flex flex-wrap gap-x-6 gap-y-4">
-
-            {[
-              "Practical guidance",
-              "Smarter workflows",
-              "Ongoing support",
-            ].map((item) => (
-              <div key={item} className="flex items-center gap-2">
-                <CheckCircle2
-                  size={17}
-                  className="shrink-0 text-[#2563EB]"
-                />
-                <span className="text-xs font-medium text-slate-600 sm:text-sm">
-                  {item}
+              {/* BADGE */}
+              <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-2">
+                <span className="h-2 w-2 rounded-full bg-primary" />
+                <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-primary sm:text-xs">
+                  About AML SoftServe
                 </span>
               </div>
-            ))}
+
+              {/* HEADING */}
+              <h1 className="max-w-2xl text-[clamp(2.7rem,5.2vw,4.7rem)] font-semibold leading-[1.08] tracking-[-0.055em] text-secondary">
+                Making compliance
+                <span className="block text-primary">
+                  clearer and simpler.
+                </span>
+              </h1>
+
+              {/* DESCRIPTION */}
+              <p className="mt-7 max-w-xl text-sm leading-7 text-text sm:text-base sm:leading-8">
+                We help businesses navigate AML/CTF responsibilities
+                with practical guidance, thoughtful solutions and
+                a clear approach to compliance. Our focus is on making
+                compliance easier to understand and manage.
+              </p>
+
+              {/* BUTTONS */}
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+
+                <Link
+                  href="/contact"
+                  className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition-all duration-300 hover:-translate-y-1 hover:bg-primary-hover"
+                >
+                  Talk to our team
+                  <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+                </Link>
+
+                <Link
+                  href="/services"
+                  className="group inline-flex items-center gap-3 rounded-full border border-secondary/20 bg-white px-7 py-4 text-sm font-semibold text-secondary transition-all duration-300 hover:border-primary hover:text-primary"
+                >
+                  Explore services
+                  <ArrowUpRight size={17} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+                </Link>
+
+              </div>
+
+              {/* BENEFITS */}
+              <div className="mt-10 border-t border-secondary/15 pt-7">
+                <div className="flex flex-wrap gap-x-6 gap-y-4">
+                  {[
+                    "Practical guidance",
+                    "Smarter workflows",
+                    "Ongoing support",
+                  ].map((item) => (
+                    <div key={item} className="flex items-center gap-2">
+                      <CheckCircle2
+                        size={17}
+                        className="shrink-0 text-primary"
+                      />
+                      <span className="text-xs font-medium text-text sm:text-sm">
+                        {item}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+            </motion.div>
+
+            {/* RIGHT IMAGE SECTION */}
+            <motion.div
+              initial={{ opacity: 0, x: 25 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.9, delay: 0.2 }}
+              className="relative mx-auto w-full max-w-[600px] lg:ml-auto"
+            >
+
+              <div className="absolute -right-5 -top-5 h-32 w-32 rounded-full border border-primary/30 sm:-right-8 sm:-top-8 sm:h-40 sm:w-40" />
+
+              <div className="relative">
+
+                {/* MAIN IMAGE */}
+                <div className="relative aspect-[1.08/1] overflow-hidden rounded-[24px] border border-secondary/10 bg-light shadow-2xl shadow-secondary/10 sm:rounded-[30px]">
+
+                  <div
+                    className="absolute inset-0 bg-cover bg-center"
+                    style={{
+                      backgroundImage: "url('/images/about/hero.jpg')",
+                    }}
+                  />
+
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#213555]/90 via-[#213555]/10 to-transparent" />
+
+                  <div className="absolute inset-x-0 bottom-0 p-6 text-white sm:p-8">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#E9B3A5] sm:text-xs">
+                      Our approach
+                    </p>
+
+                    <h2 className="mt-3 max-w-sm text-xl font-semibold leading-snug sm:text-2xl md:text-3xl">
+                      Compliance that works with your business.
+                    </h2>
+                  </div>
+                </div>
+
+                {/* BOTTOM FLOATING CARD */}
+                <motion.div
+                  animate={{ y: [0, 7, 0] }}
+                  transition={{
+                    duration: 4.5,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
+                  className="absolute -bottom-6 right-2 z-10 flex items-center gap-3 rounded-2xl border border-secondary/10 bg-white p-4 shadow-xl shadow-secondary/10 sm:-right-7 sm:p-5"
+                >
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <CheckCircle2 size={22} />
+                  </div>
+
+                  <div>
+                    <p className="text-sm font-semibold text-secondary">
+                      Practical support
+                    </p>
+                    <p className="mt-1 text-[10px] text-text">
+                      Clear and organised processes
+                    </p>
+                  </div>
+                </motion.div>
+
+              </div>
+
+              <div className="absolute -bottom-12 -left-7 -z-10 h-28 w-28 rounded-full border border-secondary/20" />
+
+            </motion.div>
 
           </div>
         </div>
-
-      </motion.div>
-
-
-      {/* RIGHT IMAGE SECTION */}
-      <motion.div
-        initial={{ opacity: 0, x: 25 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.9, delay: 0.2 }}
-        className="relative mx-auto w-full max-w-[600px] lg:ml-auto"
-      >
-
-        {/* DECORATIVE CIRCLE */}
-        <div className="absolute -right-5 -top-5 h-32 w-32 rounded-full border border-blue-200 sm:-right-8 sm:-top-8 sm:h-40 sm:w-40" />
-
-        <div className="relative">
-
-          {/* MAIN IMAGE */}
-          <div className="relative aspect-[1.08/1] overflow-hidden rounded-[24px] border border-slate-200 bg-slate-100 shadow-2xl shadow-slate-900/10 sm:rounded-[30px]">
-
-            <div
-              className="absolute inset-0 bg-cover bg-center"
-              style={{
-                backgroundImage: "url('/images/about/hero.jpg')",
-              }}
-            />
-
-            {/* IMAGE OVERLAY */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/85 via-[#0F172A]/10 to-transparent" />
-
-            {/* IMAGE CAPTION */}
-            <div className="absolute inset-x-0 bottom-0 p-6 text-white sm:p-8">
-
-              <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-blue-200 sm:text-xs">
-                Our approach
-              </p>
-
-              <h2 className="mt-3 max-w-sm text-xl font-semibold leading-snug sm:text-2xl md:text-3xl">
-                Compliance that works with your business.
-              </h2>
-
-            </div>
-          </div>
-
-
-          {/* BOTTOM FLOATING CARD */}
-          <motion.div
-            animate={{ y: [0, 7, 0] }}
-            transition={{
-              duration: 4.5,
-              repeat: Infinity,
-              ease: "easeInOut",
-            }}
-            className="absolute -bottom-6 right-2 z-10 flex items-center gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-xl shadow-slate-900/10 sm:-right-7 sm:p-5"
-          >
-
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-50 text-green-600">
-              <CheckCircle2 size={22} />
-            </div>
-
-            <div>
-              <p className="text-sm font-semibold text-[#0F172A]">
-                Practical support
-              </p>
-              <p className="mt-1 text-[10px] text-slate-500">
-                Clear and organised processes
-              </p>
-            </div>
-
-          </motion.div>
-
-        </div>
-
-        {/* BOTTOM DECORATIVE CIRCLE */}
-        <div className="absolute -bottom-12 -left-7 -z-10 h-28 w-28 rounded-full border border-blue-200" />
-
-      </motion.div>
-
-    </div>
-  </div>
-</section>
-
-
-
+      </section>
 
       {/* INTRODUCTION SECTION */}
-      <section className="bg-[#F1F5F9] px-6 py-20 md:px-10 md:py-28">
+      <section className="bg-light px-6 py-20 md:px-10 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-12 lg:gap-20">
 
           <motion.div
@@ -251,13 +229,13 @@ export default function AboutPage() {
             variants={fadeUp}
             className="lg:col-span-5"
           >
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563EB]">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
               Who we are
             </span>
 
-            <h2 className="mt-6 text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
+            <h2 className="mt-6 text-4xl font-semibold leading-tight tracking-tight text-secondary md:text-5xl">
               A better way to approach
-              <span className="text-[#2563EB]"> compliance.</span>
+              <span className="text-primary"> compliance.</span>
             </h2>
           </motion.div>
 
@@ -268,20 +246,20 @@ export default function AboutPage() {
             variants={fadeUp}
             className="lg:col-span-7"
           >
-            <p className="text-lg leading-9 text-slate-700">
+            <p className="text-lg leading-9 text-secondary/90">
               AML and counter-terrorism financing obligations can feel
               complicated, especially when businesses are trying to balance
               compliance with their everyday operations.
             </p>
 
-            <p className="mt-6 text-base leading-8 text-slate-600">
+            <p className="mt-6 text-base leading-8 text-text">
               At AML SoftServe, our approach is centred on making those
               responsibilities easier to understand and manage. We focus on
               practical guidance, clear processes and solutions that consider
               the way each business operates.
             </p>
 
-            <p className="mt-6 text-base leading-8 text-slate-600">
+            <p className="mt-6 text-base leading-8 text-text">
               We believe compliance should be more than a box-ticking exercise.
               It should be part of a thoughtful business framework that
               supports accountability, awareness and long-term confidence.
@@ -289,17 +267,18 @@ export default function AboutPage() {
 
             <Link
               href="/services"
-              className="mt-8 inline-flex items-center gap-3 border-b border-[#2563EB] pb-2 text-sm font-semibold text-[#2563EB] transition-all hover:gap-5"
+              className="mt-8 inline-flex items-center gap-3 border-b border-primary pb-2 text-sm font-semibold text-primary transition-all hover:gap-5"
             >
               Explore our services
               <ArrowRight size={17} />
             </Link>
           </motion.div>
+
         </div>
       </section>
 
       {/* APPROACH SECTION */}
-      <section className="px-6 py-20 md:px-10 md:py-28">
+      <section className="bg-background px-6 py-20 md:px-10 md:py-28">
         <div className="mx-auto max-w-7xl">
 
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
@@ -310,20 +289,20 @@ export default function AboutPage() {
               viewport={{ once: true, amount: 0.2 }}
               variants={fadeUp}
             >
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563EB]">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
                 Our approach
               </span>
 
-              <h2 className="mt-6 text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
+              <h2 className="mt-6 text-4xl font-semibold leading-tight tracking-tight text-secondary md:text-5xl">
                 Less confusion.
-                <span className="block text-[#2563EB]">
+                <span className="block text-primary">
                   More confidence.
                 </span>
               </h2>
 
-              <p className="mt-7 max-w-lg text-base leading-8 text-slate-600">
+              <p className="mt-7 max-w-lg text-base leading-8 text-text">
                 Every business has different risks, responsibilities and
-                priorities. That &apos;s why we believe compliance solutions should
+                priorities. That&apos;s why we believe compliance solutions should
                 be practical, relevant and built around your business.
               </p>
 
@@ -335,13 +314,10 @@ export default function AboutPage() {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: index * 0.1 }}
-                    className="flex items-center gap-4 border-b border-slate-200 pb-5"
+                    className="flex items-center gap-4 border-b border-secondary/10 pb-5"
                   >
-                    <CheckCircle2
-                      size={21}
-                      className="shrink-0 text-[#2563EB]"
-                    />
-                    <span className="text-sm font-medium text-slate-700 md:text-base">
+                    <CheckCircle2 size={21} className="shrink-0 text-primary" />
+                    <span className="text-sm font-medium text-secondary/80 md:text-base">
                       {item}
                     </span>
                   </motion.div>
@@ -360,28 +336,28 @@ export default function AboutPage() {
                 <div
                   className="h-[420px] bg-cover bg-center md:h-[560px]"
                   style={{
-                    backgroundImage:
-                      "url('images/about/apporach.jpg')",
+                    backgroundImage: "url('/images/about/apporach.jpg')",
                   }}
                 />
               </div>
 
-              <div className="absolute -bottom-6 -left-3 max-w-[230px] rounded-xl bg-[#0F172A] p-6 text-white shadow-2xl md:-left-8">
-                <Building2 size={27} className="text-blue-400" />
+              <div className="absolute -bottom-6 -left-3 max-w-[230px] rounded-xl bg-secondary p-6 text-white shadow-2xl md:-left-8">
+                <Building2 size={27} className="text-[#E78A73]" />
                 <p className="mt-4 text-lg font-semibold">
                   Built around your business
                 </p>
-                <p className="mt-2 text-sm leading-6 text-slate-300">
+                <p className="mt-2 text-sm leading-6 text-white/70">
                   A practical approach to your compliance needs.
                 </p>
               </div>
             </motion.div>
+
           </div>
         </div>
       </section>
 
       {/* VALUES SECTION */}
-      <section className="bg-[#0F172A] px-6 py-20 text-white md:px-10 md:py-28">
+      <section className="bg-secondary px-6 py-20 text-white md:px-10 md:py-28">
         <div className="mx-auto max-w-7xl">
 
           <motion.div
@@ -391,16 +367,16 @@ export default function AboutPage() {
             variants={fadeUp}
             className="max-w-2xl"
           >
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-blue-400">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#E78A73]">
               What guides us
             </span>
 
             <h2 className="mt-6 text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
               The principles behind
-              <span className="text-blue-400"> our work.</span>
+              <span className="text-[#E78A73]"> our work.</span>
             </h2>
 
-            <p className="mt-6 text-base leading-8 text-slate-400">
+            <p className="mt-6 text-base leading-8 text-white/65">
               Our values shape how we think, how we work and how we support
               businesses through their compliance responsibilities.
             </p>
@@ -417,16 +393,16 @@ export default function AboutPage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ delay: index * 0.1 }}
-                  className="group bg-[#0F172A] p-7 transition-colors duration-300 hover:bg-[#172B4D] md:p-8"
+                  className="group bg-secondary p-7 transition-colors duration-300 hover:bg-[#2D4363] md:p-8"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="text-sm font-medium text-slate-500">
+                    <span className="text-sm font-medium text-white/40">
                       / {value.number}
                     </span>
                     <Icon
                       size={25}
                       strokeWidth={1.5}
-                      className="text-blue-400 transition-transform duration-300 group-hover:scale-110"
+                      className="text-[#E78A73] transition-transform duration-300 group-hover:scale-110"
                     />
                   </div>
 
@@ -434,37 +410,38 @@ export default function AboutPage() {
                     {value.title}
                   </h3>
 
-                  <p className="mt-4 text-sm leading-7 text-slate-400">
+                  <p className="mt-4 text-sm leading-7 text-white/65">
                     {value.description}
                   </p>
 
-                  <div className="mt-8 h-px w-10 bg-blue-500 transition-all duration-300 group-hover:w-full" />
+                  <div className="mt-8 h-px w-10 bg-primary transition-all duration-300 group-hover:w-full" />
                 </motion.div>
               );
             })}
           </div>
+
         </div>
       </section>
 
       {/* HOW WE WORK SECTION */}
-      <section className="px-6 py-20 md:px-10 md:py-28">
+      <section className="bg-background px-6 py-20 md:px-10 md:py-28">
         <div className="mx-auto max-w-7xl">
 
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
 
             <div className="lg:col-span-5">
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563EB]">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
                 Working together
               </span>
 
-              <h2 className="mt-6 text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
+              <h2 className="mt-6 text-4xl font-semibold leading-tight tracking-tight text-secondary md:text-5xl">
                 A clear path
-                <span className="block text-[#2563EB]">
+                <span className="block text-primary">
                   forward.
                 </span>
               </h2>
 
-              <p className="mt-6 max-w-md text-base leading-8 text-slate-600">
+              <p className="mt-6 max-w-md text-base leading-8 text-text">
                 Good compliance starts with understanding your business.
                 We focus on a straightforward process that helps identify
                 priorities and work towards practical outcomes.
@@ -504,23 +481,23 @@ export default function AboutPage() {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true, amount: 0.2 }}
                     transition={{ delay: index * 0.15 }}
-                    className="group flex gap-6 border-b border-slate-200 py-8 first:pt-0"
+                    className="group flex gap-6 border-b border-secondary/10 py-8 first:pt-0"
                   >
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-50 text-[#2563EB] transition-colors group-hover:bg-[#2563EB] group-hover:text-white">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-white">
                       <Icon size={21} />
                     </div>
 
                     <div className="flex-1">
                       <div className="flex items-center justify-between">
-                        <h3 className="text-xl font-semibold">
+                        <h3 className="text-xl font-semibold text-secondary">
                           {step.title}
                         </h3>
-                        <span className="text-sm font-medium text-slate-400">
+                        <span className="text-sm font-medium text-text/60">
                           {step.number}
                         </span>
                       </div>
 
-                      <p className="mt-3 text-sm leading-7 text-slate-600 md:text-base">
+                      <p className="mt-3 text-sm leading-7 text-text md:text-base">
                         {step.description}
                       </p>
                     </div>
@@ -528,12 +505,10 @@ export default function AboutPage() {
                 );
               })}
             </div>
+
           </div>
         </div>
       </section>
-
-
-
 
     </main>
   );

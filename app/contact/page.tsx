@@ -14,7 +14,6 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
-
 const fadeUp = {
   hidden: { opacity: 0, y: 25 },
   visible: { opacity: 1, y: 0 },
@@ -29,12 +28,11 @@ export default function ContactPage() {
   };
 
   return (
-    <main className="overflow-hidden bg-[#FDFDFD] text-[#0F172A]">
+    <main className="overflow-hidden bg-[#FAF9F6] text-[#213555]">
 
       {/* HERO SECTION */}
       <section className="px-5 pb-16 pt-24 sm:px-8 sm:pb-20 sm:pt-28 md:px-10 md:pt-32">
         <div className="mx-auto max-w-7xl">
-
           <motion.div
             initial="hidden"
             animate="visible"
@@ -47,9 +45,9 @@ export default function ContactPage() {
           >
             <motion.span
               variants={fadeUp}
-              className="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#2563EB]"
+              className="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#C94A2E]"
             >
-              <span className="h-px w-8 bg-[#2563EB]" />
+              <span className="h-px w-8 bg-[#C94A2E]" />
               Contact Us
             </motion.span>
 
@@ -58,7 +56,7 @@ export default function ContactPage() {
               className="mt-8 max-w-5xl text-[clamp(2.7rem,7vw,5.8rem)] font-semibold leading-[1.08] tracking-[-0.045em]"
             >
               Let &apos;s start a
-              <span className="block text-[#2563EB]">
+              <span className="block text-[#C94A2E]">
                 conversation.
               </span>
             </motion.h1>
@@ -75,21 +73,20 @@ export default function ContactPage() {
 
               <Link
                 href="/about"
-                className="group inline-flex w-fit shrink-0 items-center gap-3 text-sm font-semibold transition-colors hover:text-[#2563EB]"
+                className="group inline-flex w-fit shrink-0 items-center gap-3 text-sm font-semibold transition-colors hover:text-[#C94A2E]"
               >
                 Learn about us
-                <span className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 transition-all group-hover:border-[#2563EB] group-hover:bg-[#2563EB] group-hover:text-white">
+                <span className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 transition-all group-hover:border-[#C94A2E] group-hover:bg-[#C94A2E] group-hover:text-white">
                   <ArrowUpRight size={18} />
                 </span>
               </Link>
             </motion.div>
           </motion.div>
-
         </div>
       </section>
 
       {/* CONTACT MAIN SECTION */}
-      <section className="bg-[#F1F5F9] px-5 py-16 sm:px-8 md:px-10 md:py-24">
+      <section className="bg-[#F1EDE7] px-5 py-16 sm:px-8 md:px-10 md:py-24">
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-12 lg:gap-16">
 
           {/* LEFT CONTACT INFORMATION */}
@@ -100,7 +97,7 @@ export default function ContactPage() {
             variants={fadeUp}
             className="lg:col-span-5"
           >
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563EB]">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C94A2E]">
               Get in touch
             </span>
 
@@ -118,9 +115,9 @@ export default function ContactPage() {
 
               <a
                 href="mailto:info@amlsoftserve.com.au"
-                className="group flex items-start gap-5 rounded-xl border border-slate-200 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-lg"
+                className="group flex items-start gap-5 rounded-xl border border-slate-200 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#C94A2E]/40 hover:shadow-lg"
               >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-[#2563EB]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#C94A2E]/10 text-[#C94A2E]">
                   <Mail size={21} />
                 </div>
 
@@ -133,15 +130,15 @@ export default function ContactPage() {
 
                 <ArrowUpRight
                   size={18}
-                  className="ml-auto text-slate-400 transition-colors group-hover:text-[#2563EB]"
+                  className="ml-auto text-slate-400 transition-colors group-hover:text-[#C94A2E]"
                 />
               </a>
 
               <a
                 href="tel:+61000000000"
-                className="group flex items-start gap-5 rounded-xl border border-slate-200 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-lg"
+                className="group flex items-start gap-5 rounded-xl border border-slate-200 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#C94A2E]/40 hover:shadow-lg"
               >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-[#2563EB]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#C94A2E]/10 text-[#C94A2E]">
                   <Phone size={21} />
                 </div>
 
@@ -154,12 +151,12 @@ export default function ContactPage() {
 
                 <ArrowUpRight
                   size={18}
-                  className="ml-auto text-slate-400 transition-colors group-hover:text-[#2563EB]"
+                  className="ml-auto text-slate-400 transition-colors group-hover:text-[#C94A2E]"
                 />
               </a>
 
               <div className="flex items-start gap-5 rounded-xl border border-slate-200 bg-white p-5">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-[#2563EB]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#C94A2E]/10 text-[#C94A2E]">
                   <Clock size={21} />
                 </div>
 
@@ -172,14 +169,13 @@ export default function ContactPage() {
                   </p>
                 </div>
               </div>
-
             </div>
 
             {/* Small Note */}
             <div className="mt-8 flex items-start gap-3">
               <ShieldCheck
                 size={21}
-                className="mt-0.5 shrink-0 text-[#2563EB]"
+                className="mt-0.5 shrink-0 text-[#C94A2E]"
               />
               <p className="text-xs leading-6 text-slate-500">
                 Your enquiry will be treated professionally and handled
@@ -199,11 +195,11 @@ export default function ContactPage() {
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 md:p-10">
 
               <div className="mb-8">
-                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#2563EB]">
+                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C94A2E]">
                   Send an enquiry
                 </span>
 
-                <h2 className="mt-4 text-2xl font-semibold tracking-tight sm:text-3xl">
+                <h2 className="mt-4 text-2xl font-semibold tracking-tight">
                   Tell us how we can help.
                 </h2>
 
@@ -214,7 +210,7 @@ export default function ContactPage() {
 
               {submitted ? (
                 <div className="flex min-h-[350px] flex-col items-center justify-center text-center">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-blue-50 text-[#2563EB]">
+                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[#C94A2E]/10 text-[#C94A2E]">
                     <CheckCircle2 size={34} />
                   </div>
 
@@ -229,7 +225,7 @@ export default function ContactPage() {
 
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#2563EB] hover:gap-3"
+                    className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#C94A2E] hover:gap-3"
                   >
                     Submit another enquiry
                     <ArrowRight size={17} />
@@ -254,7 +250,7 @@ export default function ContactPage() {
                         type="text"
                         required
                         placeholder="Enter your first name"
-                        className="w-full rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:ring-4 focus:ring-blue-100"
+                        className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
                       />
                     </div>
 
@@ -272,7 +268,7 @@ export default function ContactPage() {
                         type="text"
                         required
                         placeholder="Enter your last name"
-                        className="w-full rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:ring-4 focus:ring-blue-100"
+                        className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
                       />
                     </div>
                   </div>
@@ -293,7 +289,7 @@ export default function ContactPage() {
                         type="email"
                         required
                         placeholder="you@example.com"
-                        className="w-full rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:ring-4 focus:ring-blue-100"
+                        className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
                       />
                     </div>
 
@@ -310,7 +306,7 @@ export default function ContactPage() {
                         name="phone"
                         type="tel"
                         placeholder="+61 000 000 000"
-                        className="w-full rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:ring-4 focus:ring-blue-100"
+                        className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
                       />
                     </div>
                   </div>
@@ -329,7 +325,7 @@ export default function ContactPage() {
                       name="company"
                       type="text"
                       placeholder="Your company name"
-                      className="w-full rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:ring-4 focus:ring-blue-100"
+                      className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
                     />
                   </div>
 
@@ -347,7 +343,7 @@ export default function ContactPage() {
                       name="service"
                       required
                       defaultValue=""
-                      className="w-full rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-sm text-slate-600 outline-none transition-all focus:border-[#2563EB] focus:bg-white focus:ring-4 focus:ring-blue-100"
+                      className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm text-slate-600 outline-none transition-all focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
                     >
                       <option value="" disabled>
                         Select a service
@@ -383,14 +379,14 @@ export default function ContactPage() {
                       required
                       rows={5}
                       placeholder="Tell us a little about your requirements..."
-                      className="w-full resize-none rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#2563EB] focus:bg-white focus:ring-4 focus:ring-blue-100"
+                      className="w-full resize-none rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
                     />
                   </div>
 
                   {/* Submit */}
                   <button
                     type="submit"
-                    className="group flex w-full items-center justify-center gap-3 rounded-full bg-[#2563EB] px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-blue-900/10 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 sm:w-fit"
+                    className="group flex w-full items-center justify-center gap-3 rounded-full bg-[#C94A2E] px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-[#C94A2E]/20 transition-all duration-300 hover:-translate-y-1 hover:opacity-90 sm:w-fit"
                   >
                     Send enquiry
                     <ArrowRight
@@ -406,13 +402,10 @@ export default function ContactPage() {
 
                 </form>
               )}
-
             </div>
           </motion.div>
-
         </div>
       </section>
-
     </main>
   );
 }

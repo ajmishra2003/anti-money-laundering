@@ -5,3 +5,34 @@
   --font-sans: var(--font-inter);
   --font-heading: var(--font-manrope);
 }
+
+:root {
+  /* Brand Colors */
+  --primary: #C94A2E;
+  --secondary: #213555;
+  --background: #FAF9F6;
+
+  /* Supporting Colors */
+  --heading: #213555;
+  --text: #475569;
+  --white: #FFFFFF;
+  --light: #F1EEE8;
+  --border: #E5E0D8;
+
+  /* Hover Colors */
+  --primary-hover: #A93B25;
+  --secondary-hover: #172943;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-background: var(--background);
+  --color-heading: var(--heading);
+  --color-text: var(--text);
+  --color-white: var(--white);
+  --color-light: var(--light);
+  --color-border: var(--border);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary-hover: var(--secondary-hover);
+}

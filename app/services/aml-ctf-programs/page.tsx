@@ -12,11 +12,7 @@ import {
   Users,
   GraduationCap,
   Search,
-  Scale,
-  Settings,
   CheckCircle2,
-  Building2,
-  BookOpen,
   RefreshCw,
   Target,
   LockKeyhole,
@@ -144,11 +140,11 @@ const fadeUp = {
 
 export default function AMLCTFProgramsPage() {
   return (
-    <main className="overflow-hidden bg-[#FDFDFD] text-[#0F172A]">
+    <main className="overflow-hidden bg-[#FAF9F6] text-[#213555]">
 
       {/* HERO SECTION */}
       <section className="relative px-6 pb-20 pt-16 md:px-10 md:pb-28 md:pt-24">
-        <div className="pointer-events-none absolute -right-40 -top-40 h-[450px] w-[450px] rounded-full bg-blue-100/60 blur-[110px]" />
+        <div className="pointer-events-none absolute -right-40 -top-40 h-[450px] w-[450px] rounded-full bg-[#C94A2E]/10 blur-[110px]" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2 lg:gap-16">
 
@@ -157,14 +153,14 @@ export default function AMLCTFProgramsPage() {
             animate="visible"
             variants={fadeUp}
           >
-            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-4 py-2 text-sm font-medium text-[#2563EB]">
+            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#C94A2E]/20 bg-[#C94A2E]/10 px-4 py-2 text-sm font-medium text-[#C94A2E]">
               <ShieldCheck size={16} />
               AML Compliance Services
             </div>
 
             <h1 className="max-w-2xl text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl lg:text-[62px]">
               AML/CTF Programs Built Around{" "}
-              <span className="text-[#2563EB]">Your Business.</span>
+              <span className="text-[#C94A2E]">Your Business.</span>
             </h1>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-600 md:text-lg">
@@ -177,7 +173,7 @@ export default function AMLCTFProgramsPage() {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-3 rounded-lg bg-[#2563EB] px-6 py-4 text-sm font-semibold text-white transition hover:bg-blue-700"
+                className="inline-flex items-center gap-3 rounded-lg bg-[#C94A2E] px-6 py-4 text-sm font-semibold text-white transition hover:opacity-90"
               >
                 Discuss Your Requirements
                 <ArrowRight size={18} />
@@ -185,7 +181,7 @@ export default function AMLCTFProgramsPage() {
 
               <Link
                 href="#program-components"
-                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-6 py-4 text-sm font-semibold text-[#0F172A] transition hover:border-[#2563EB] hover:text-[#2563EB]"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-6 py-4 text-sm font-semibold text-[#213555] transition hover:border-[#C94A2E] hover:text-[#C94A2E]"
               >
                 Explore Program Components
               </Link>
@@ -193,7 +189,7 @@ export default function AMLCTFProgramsPage() {
 
             <div className="mt-12 grid max-w-lg grid-cols-2 gap-6 border-t border-slate-200 pt-7">
               <div>
-                <div className="flex items-center gap-2 text-[#2563EB]">
+                <div className="flex items-center gap-2 text-[#C94A2E]">
                   <ClipboardCheck size={19} />
                   <span className="text-sm font-semibold">
                     Clear Framework
@@ -205,7 +201,7 @@ export default function AMLCTFProgramsPage() {
               </div>
 
               <div>
-                <div className="flex items-center gap-2 text-[#2563EB]">
+                <div className="flex items-center gap-2 text-[#C94A2E]">
                   <LockKeyhole size={19} />
                   <span className="text-sm font-semibold">
                     Practical Controls
@@ -232,16 +228,16 @@ export default function AMLCTFProgramsPage() {
                 className="h-full w-full object-cover"
               />
 
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/65 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#213555]/65 via-transparent to-transparent" />
 
-              <div className="absolute bottom-6 left-6 right-6 rounded-xl w-fit max-w-[calc(100%-3.5rem)] border border-white/20 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-8 sm:left-8 sm:right-8">
+              <div className="absolute bottom-6 left-6 right-6 w-fit max-w-[calc(100%-3.5rem)] rounded-xl border border-white/20 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-8 sm:left-8 sm:right-8">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-blue-50 text-[#2563EB]">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#C94A2E]/10 text-[#C94A2E]">
                     <ShieldCheck size={23} />
                   </div>
 
                   <div>
-                    <p className="font-semibold text-[#0F172A]">
+                    <p className="font-semibold text-[#213555]">
                       A Stronger Compliance Framework
                     </p>
                     <p className="mt-1 text-sm text-slate-500">
@@ -252,14 +248,14 @@ export default function AMLCTFProgramsPage() {
               </div>
             </div>
 
-            <div className="absolute -right-5 -top-5 -z-10 h-36 w-36 rounded-full bg-blue-100 blur-3xl" />
-            <div className="absolute -bottom-8 -left-8 -z-10 h-40 w-40 rounded-full bg-blue-50 blur-2xl" />
+            <div className="absolute -right-5 -top-5 -z-10 h-36 w-36 rounded-full bg-[#C94A2E]/15 blur-3xl" />
+            <div className="absolute -bottom-8 -left-8 -z-10 h-40 w-40 rounded-full bg-[#C94A2E]/10 blur-2xl" />
           </motion.div>
         </div>
       </section>
 
       {/* INTRODUCTION */}
-      <section className="border-y border-slate-100 bg-slate-50 px-6 py-20 md:px-10 md:py-24">
+      <section className="border-y border-slate-100 bg-[#F1EDE7] px-6 py-20 md:px-10 md:py-24">
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -268,7 +264,7 @@ export default function AMLCTFProgramsPage() {
           className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:items-center"
         >
           <div>
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-[#2563EB]">
+            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-[#C94A2E]">
               Understanding AML/CTF Programs
             </p>
 
@@ -307,7 +303,7 @@ export default function AMLCTFProgramsPage() {
             variants={fadeUp}
             className="mb-14 max-w-2xl"
           >
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-[#2563EB]">
+            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-[#C94A2E]">
               What Your Program Covers
             </p>
 
@@ -335,10 +331,10 @@ export default function AMLCTFProgramsPage() {
                     duration: 0.5,
                     delay: (index % 3) * 0.08,
                   }}
-                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-900/5"
+                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#C94A2E]/30 hover:shadow-xl hover:shadow-slate-900/5"
                 >
                   <div className="flex items-start justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-[#2563EB] transition group-hover:bg-[#2563EB] group-hover:text-white">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#C94A2E]/10 text-[#C94A2E] transition group-hover:bg-[#C94A2E] group-hover:text-white">
                       <Icon size={23} />
                     </div>
 
@@ -365,7 +361,7 @@ export default function AMLCTFProgramsPage() {
                       >
                         <CheckCircle2
                           size={17}
-                          className="mt-0.5 shrink-0 text-[#2563EB]"
+                          className="mt-0.5 shrink-0 text-[#C94A2E]"
                         />
                         {point}
                       </li>
@@ -379,7 +375,7 @@ export default function AMLCTFProgramsPage() {
       </section>
 
       {/* IMPLEMENTATION PROCESS */}
-      <section className="bg-[#0F172A] px-6 py-20 text-white md:px-10 md:py-28">
+      <section className="bg-[#213555] px-6 py-20 text-white md:px-10 md:py-28">
         <div className="mx-auto max-w-7xl">
 
           <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
@@ -390,11 +386,11 @@ export default function AMLCTFProgramsPage() {
               viewport={{ once: true }}
               variants={fadeUp}
             >
-              <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">
+              <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-[#C94A2E]">
                 Our Approach
               </p>
 
-              <h2 className="max-w-lg text-3xl font-semibold leading-tight tracking-tight md:text-4xl">
+              <h2 className="max-w-lg text-3xl font-semibold leading-tight tracking-tight text-white md:text-4xl">
                 A practical process from planning to ongoing review.
               </h2>
 
@@ -406,7 +402,7 @@ export default function AMLCTFProgramsPage() {
 
               <Link
                 href="/contact"
-                className="mt-9 inline-flex items-center gap-3 rounded-lg bg-[#2563EB] px-6 py-4 text-sm font-semibold text-white transition hover:bg-blue-500"
+                className="mt-9 inline-flex items-center gap-3 rounded-lg bg-[#C94A2E] px-6 py-4 text-sm font-semibold text-white transition hover:opacity-90"
               >
                 Discuss Your AML/CTF Program
                 <ArrowRight size={18} />
@@ -421,9 +417,9 @@ export default function AMLCTFProgramsPage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="rounded-xl border border-white/10 bg-white/[0.04] p-6 transition hover:bg-white/[0.08]"
+                  className="rounded-xl border border-white/10 bg-white/[0.04] p-6 transition hover:border-[#C94A2E]/40 hover:bg-white/[0.08]"
                 >
-                  <span className="text-sm font-semibold text-blue-400">
+                  <span className="text-sm font-semibold text-[#C94A2E]">
                     {step.number}
                   </span>
 
@@ -431,7 +427,7 @@ export default function AMLCTFProgramsPage() {
                     {step.title}
                   </h3>
 
-                  <p className="mt-3 text-sm leading-7 text-slate-400">
+                  <p className="mt-3 text-sm leading-7 text-slate-300">
                     {step.description}
                   </p>
                 </motion.div>
@@ -459,10 +455,10 @@ export default function AMLCTFProgramsPage() {
               className="h-full w-full object-cover"
             />
 
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#213555]/70 to-transparent" />
 
             <div className="absolute bottom-6 left-6 text-white">
-              <p className="text-sm font-medium text-blue-200">
+              <p className="text-sm font-medium text-white/80">
                 Better compliance foundations
               </p>
               <h3 className="mt-2 max-w-sm text-2xl font-semibold">
@@ -477,7 +473,7 @@ export default function AMLCTFProgramsPage() {
             viewport={{ once: true }}
             variants={fadeUp}
           >
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-[#2563EB]">
+            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-[#C94A2E]">
               Why It Matters
             </p>
 
@@ -496,7 +492,7 @@ export default function AMLCTFProgramsPage() {
                 <div key={benefit} className="flex items-start gap-3">
                   <CheckCircle2
                     size={19}
-                    className="mt-0.5 shrink-0 text-[#2563EB]"
+                    className="mt-0.5 shrink-0 text-[#C94A2E]"
                   />
                   <span className="text-sm leading-6 text-slate-700">
                     {benefit}

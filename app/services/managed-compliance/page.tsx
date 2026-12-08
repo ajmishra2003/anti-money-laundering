@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -9,16 +8,11 @@ import {
   ShieldCheck,
   Users,
   ClipboardCheck,
-  CalendarCheck,
   FileText,
   Search,
   CheckCircle2,
-  Settings,
   RefreshCw,
-  ChartNoAxesCombined,
   Headset,
-  Clock,
-  Building2,
 } from "lucide-react";
 
 const services = [
@@ -104,7 +98,7 @@ const process = [
 
 export default function ManagedCompliancePage() {
   return (
-    <main className="overflow-hidden bg-[#FDFDFD] text-[#0F172A]">
+    <main className="overflow-hidden bg-[#FAF9F6] text-[#213555]">
       {/* HERO */}
       <section className="relative px-6 pb-20 pt-16 md:px-10 md:pb-28 md:pt-24">
         <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
@@ -113,14 +107,16 @@ export default function ManagedCompliancePage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
           >
-            <span className="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-4 py-2 text-sm font-semibold text-[#2563EB]">
+            <span className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#C94A2E]/20 bg-[#C94A2E]/10 px-4 py-2 text-sm font-semibold text-[#C94A2E]">
               <Headset size={16} />
               Managed Compliance
             </span>
 
-            <h1 className="max-w-3xl text-4xl font-semibold leading-[1.12] tracking-tight text-[#0F172A] sm:text-5xl lg:text-[62px]">
+            <h1 className="max-w-3xl text-4xl font-semibold leading-[1.12] tracking-tight text-[#213555] sm:text-5xl lg:text-[62px]">
               Ongoing Compliance Support,{" "}
-              <span className="text-[#2563EB]">Without the Complexity.</span>
+              <span className="text-[#C94A2E]">
+                Without the Complexity.
+              </span>
             </h1>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-600 md:text-lg">
@@ -132,7 +128,7 @@ export default function ManagedCompliancePage() {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-3 rounded-lg bg-[#2563EB] px-7 py-4 text-sm font-semibold text-white transition hover:bg-blue-700"
+                className="inline-flex items-center gap-3 rounded-lg bg-[#C94A2E] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#A83C25]"
               >
                 Discuss Managed Compliance
                 <ArrowUpRight size={18} />
@@ -140,7 +136,7 @@ export default function ManagedCompliancePage() {
 
               <Link
                 href="#managed-services"
-                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-7 py-4 text-sm font-semibold text-[#0F172A] transition hover:border-[#2563EB] hover:text-[#2563EB]"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-7 py-4 text-sm font-semibold text-[#213555] transition hover:border-[#C94A2E] hover:text-[#C94A2E]"
               >
                 Explore Our Services
                 <ArrowRight size={17} />
@@ -149,7 +145,7 @@ export default function ManagedCompliancePage() {
 
             <div className="mt-12 grid max-w-lg grid-cols-2 gap-6 border-t border-slate-200 pt-7">
               <div>
-                <p className="text-2xl font-semibold text-[#0F172A]">
+                <p className="text-2xl font-semibold text-[#213555]">
                   Ongoing
                 </p>
                 <p className="mt-1 text-sm text-slate-500">
@@ -157,7 +153,7 @@ export default function ManagedCompliancePage() {
                 </p>
               </div>
               <div>
-                <p className="text-2xl font-semibold text-[#0F172A]">
+                <p className="text-2xl font-semibold text-[#213555]">
                   Practical
                 </p>
                 <p className="mt-1 text-sm text-slate-500">
@@ -173,10 +169,10 @@ export default function ManagedCompliancePage() {
             transition={{ duration: 0.8, delay: 0.15 }}
             className="relative"
           >
-            <div className="absolute -right-8 -top-8 h-48 w-48 rounded-full bg-blue-100/70 blur-3xl" />
-            <div className="absolute -bottom-8 -left-8 h-48 w-48 rounded-full bg-slate-200/70 blur-3xl" />
+            <div className="absolute -right-8 -top-8 h-48 w-48 rounded-full bg-[#C94A2E]/10 blur-3xl" />
+            <div className="absolute -bottom-8 -left-8 h-48 w-48 rounded-full bg-[#213555]/10 blur-3xl" />
 
-            <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-3 shadow-[0_25px_70px_rgba(15,23,42,0.10)]">
+            <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-3 shadow-[0_25px_70px_rgba(33,53,85,0.10)]">
               <img
                 src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85"
                 alt="Professionals working together on business compliance"
@@ -185,11 +181,11 @@ export default function ManagedCompliancePage() {
 
               <div className="absolute bottom-7 left-7 right-7 w-fit max-w-[calc(100%-3.5rem)] rounded-xl border border-white/60 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-9 sm:left-9 sm:right-9">
                 <div className="flex items-center gap-1">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-[#2563EB]">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#C94A2E]/10 text-[#C94A2E]">
                     <ShieldCheck size={24} />
                   </div>
                   <div>
-                    <p className="font-semibold text-[#0F172A]">
+                    <p className="font-semibold text-[#213555]">
                       Managed Compliance Support
                     </p>
                     <p className="mt-1 text-sm text-slate-500">
@@ -204,10 +200,10 @@ export default function ManagedCompliancePage() {
       </section>
 
       {/* INTRODUCTION */}
-      <section className="border-y border-slate-100 bg-slate-50/80 px-6 py-20 md:px-10 md:py-24">
+      <section className="border-y border-slate-200 bg-[#F1EDE7] px-6 py-20 md:px-10 md:py-24">
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
-            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#2563EB]">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#C94A2E]">
               Compliance That Works With You
             </span>
             <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
@@ -238,7 +234,7 @@ export default function ManagedCompliancePage() {
       >
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl">
-            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#2563EB]">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#C94A2E]">
               What We Can Support
             </span>
             <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
@@ -262,10 +258,10 @@ export default function ManagedCompliancePage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.15 }}
                   transition={{ duration: 0.5, delay: index * 0.07 }}
-                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-[0_18px_45px_rgba(15,23,42,0.07)]"
+                  className="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#C94A2E]/40 hover:shadow-[0_18px_45px_rgba(33,53,85,0.07)]"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-[#2563EB] transition group-hover:bg-[#2563EB] group-hover:text-white">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#C94A2E]/10 text-[#C94A2E] transition group-hover:bg-[#C94A2E] group-hover:text-white">
                       <Icon size={23} />
                     </div>
                     <span className="text-sm font-semibold text-slate-300">
@@ -273,7 +269,7 @@ export default function ManagedCompliancePage() {
                     </span>
                   </div>
 
-                  <h3 className="mt-7 text-xl font-semibold text-[#0F172A]">
+                  <h3 className="mt-7 text-xl font-semibold text-[#213555]">
                     {item.title}
                   </h3>
                   <p className="mt-3 text-sm leading-7 text-slate-600">
@@ -287,7 +283,7 @@ export default function ManagedCompliancePage() {
       </section>
 
       {/* BENEFITS */}
-      <section className="bg-[#0F172A] px-6 py-20 text-white md:px-10 md:py-28">
+      <section className="bg-[#213555] px-6 py-20 text-white md:px-10 md:py-28">
         <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2">
           <motion.div
             initial={{ opacity: 0, x: -25 }}
@@ -302,19 +298,19 @@ export default function ManagedCompliancePage() {
               className="h-[350px] w-full rounded-2xl object-cover sm:h-[470px]"
             />
 
-            <div className="absolute -bottom-6 right-5 rounded-xl bg-[#2563EB] p-5 shadow-xl sm:right-8 sm:p-6">
+            <div className="absolute -bottom-6 right-5 rounded-xl bg-[#C94A2E] p-5 shadow-xl sm:right-8 sm:p-6">
               <Users size={30} />
               <p className="mt-3 text-lg font-semibold">
                 Ongoing Support
               </p>
-              <p className="mt-1 text-sm text-blue-100">
+              <p className="mt-1 text-sm text-white/80">
                 A practical compliance partner
               </p>
             </div>
           </motion.div>
 
           <div className="lg:pl-5">
-            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-400">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#E58B76]">
               Why Managed Compliance
             </span>
             <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
@@ -331,7 +327,7 @@ export default function ManagedCompliancePage() {
                 <div key={benefit} className="flex items-start gap-3">
                   <CheckCircle2
                     size={19}
-                    className="mt-1 shrink-0 text-blue-400"
+                    className="mt-1 shrink-0 text-[#E58B76]"
                   />
                   <p className="text-sm leading-6 text-slate-200">
                     {benefit}
@@ -347,7 +343,7 @@ export default function ManagedCompliancePage() {
       <section className="px-6 py-20 md:px-10 md:py-28">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#2563EB]">
+            <span className="text-sm font-semibold uppercase tracking-[0.18em] text-[#C94A2E]">
               How It Works
             </span>
             <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
@@ -367,12 +363,12 @@ export default function ManagedCompliancePage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative border-t-2 border-blue-100 pt-7"
+                className="relative border-t-2 border-[#C94A2E]/25 pt-7"
               >
-                <span className="text-sm font-bold tracking-wider text-[#2563EB]">
+                <span className="text-sm font-bold tracking-wider text-[#C94A2E]">
                   STEP {step.number}
                 </span>
-                <h3 className="mt-5 text-xl font-semibold text-[#0F172A]">
+                <h3 className="mt-5 text-xl font-semibold text-[#213555]">
                   {step.title}
                 </h3>
                 <p className="mt-3 text-sm leading-7 text-slate-600">
@@ -383,7 +379,6 @@ export default function ManagedCompliancePage() {
           </div>
         </div>
       </section>
-
     </main>
   );
 }

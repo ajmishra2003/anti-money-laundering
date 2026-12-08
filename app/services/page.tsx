@@ -26,8 +26,7 @@ const services = [
     title: "Customer Due Diligence",
     subtitle: "Know your customers. Manage your risk.",
     href: "/services/customer-due-diligence",
-    image:
-      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=85",
+    image: "images/home/customer.jpg",
     description:
       "Build a clear understanding of your customers through structured identity checks, background reviews and risk-based due diligence processes.",
     icon: ShieldCheck,
@@ -44,8 +43,7 @@ const services = [
     title: "Screening & Verification",
     subtitle: "Make informed decisions with confidence.",
     href: "/services/screening-verification",
-    image:
-      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=85",
+    image: "images/home/screening.jpg",
     description:
       "Identify potential risks through reliable screening processes that help businesses understand who they are dealing with.",
     icon: Search,
@@ -62,8 +60,7 @@ const services = [
     title: "Risk Assessment",
     subtitle: "Understand risks before they become problems.",
     href: "/services/risk-assessment",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85",
+    image: "images/home/risk.jpg",
     description:
       "Evaluate your organisation's exposure to money laundering and terrorism financing risks through structured assessments.",
     icon: FileCheck,
@@ -80,8 +77,7 @@ const services = [
     title: "AML/CTF Programs",
     subtitle: "Build a stronger compliance foundation.",
     href: "/services/aml-ctf-programs",
-    image:
-      "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85",
+    image: "images/home/alm.jpg",
     description:
       "Develop practical AML/CTF policies, procedures and controls that align with your business operations and applicable obligations.",
     icon: ClipboardCheck,
@@ -98,8 +94,7 @@ const services = [
     title: "Reporting & Record Keeping",
     subtitle: "Stay organised. Stay accountable.",
     href: "/services/reporting-record-keeping",
-    image:
-      "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1000&q=85",
+    image: "images/home/reporting.jpg",
     description:
       "Establish effective reporting and documentation processes to support transparency, regulatory obligations and ongoing compliance.",
     icon: FolderCheck,
@@ -116,8 +111,7 @@ const services = [
     title: "Managed Compliance",
     subtitle: "Expert support when your business needs it.",
     href: "/services/managed-compliance",
-    image:
-      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=85",
+    image: "images/home/complexity.jpg",
     description:
       "Access ongoing compliance support to help manage AML/CTF responsibilities, maintain processes and strengthen your compliance operations.",
     icon: Users,
@@ -164,11 +158,11 @@ const fadeUp = {
 
 export default function ServicesPage() {
   return (
-    <main className="overflow-hidden bg-[#FDFDFD] text-[#0F172A]">
+    <main className="overflow-hidden bg-[#FAF9F6] text-[#213555]">
 
       {/* HERO SECTION */}
       <section className="relative px-6 pb-24 pt-20 md:px-10 md:pb-32 md:pt-28">
-        <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-blue-100/50 blur-[110px]" />
+        <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-[#C94A2E]/10 blur-[110px]" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
           <motion.div
@@ -177,16 +171,16 @@ export default function ServicesPage() {
             variants={fadeUp}
             transition={{ duration: 0.7 }}
           >
-            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-4 py-2">
-              <span className="h-2 w-2 rounded-full bg-blue-600" />
-              <span className="text-xs font-semibold uppercase tracking-[2px] text-blue-700">
+            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#C94A2E]/20 bg-[#C94A2E]/10 px-4 py-2">
+              <span className="h-2 w-2 rounded-full bg-[#C94A2E]" />
+              <span className="text-xs font-semibold uppercase tracking-[2px] text-[#C94A2E]">
                 Our Services
               </span>
             </div>
 
-            <h1 className="max-w-2xl text-4xl font-semibold leading-[1.15] tracking-tight text-[#0F172A] sm:text-5xl md:text-6xl">
+            <h1 className="max-w-2xl text-4xl font-semibold leading-[1.15] tracking-tight text-[#213555] sm:text-5xl md:text-6xl">
               Compliance solutions built around{" "}
-              <span className="text-blue-600">your business.</span>
+              <span className="text-[#C94A2E]">your business.</span>
             </h1>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-600 md:text-lg">
@@ -198,7 +192,7 @@ export default function ServicesPage() {
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link
                 href="#all-services"
-                className="group inline-flex items-center gap-3 rounded-full bg-blue-600 px-7 py-4 text-sm font-semibold text-white transition hover:bg-blue-700"
+                className="group inline-flex items-center gap-3 rounded-full bg-[#C94A2E] px-7 py-4 text-sm font-semibold text-white transition hover:opacity-90"
               >
                 Explore Our Services
                 <ArrowRight
@@ -209,7 +203,7 @@ export default function ServicesPage() {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full border border-slate-200 px-7 py-4 text-sm font-semibold text-slate-700 transition hover:border-blue-600 hover:text-blue-600"
+                className="inline-flex items-center gap-2 rounded-full border border-slate-200 px-7 py-4 text-sm font-semibold text-[#213555] transition hover:border-[#C94A2E] hover:text-[#C94A2E]"
               >
                 Talk to Our Team
                 <ArrowUpRight size={16} />
@@ -247,12 +241,12 @@ export default function ServicesPage() {
           >
             <div className="relative h-[400px] overflow-hidden rounded-[28px] sm:h-[520px]">
               <img
-                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=90"
+                src="images/about/hero.jpg"
                 alt="Modern professional business office"
                 className="h-full w-full object-cover"
               />
 
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/90 via-[#0F172A]/10 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#213555]/90 via-[#213555]/10 to-transparent" />
 
               <div className="absolute bottom-0 left-0 p-7 sm:p-10">
                 <span className="rounded-full border border-white/30 bg-white/10 px-4 py-2 text-xs font-medium text-white backdrop-blur-md">
@@ -272,11 +266,11 @@ export default function ServicesPage() {
 
             <div className="absolute -bottom-5 -left-3 hidden rounded-2xl border border-slate-100 bg-white p-5 shadow-xl sm:block md:-left-8">
               <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#C94A2E]/10 text-[#C94A2E]">
                   <ShieldCheck size={23} />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-slate-900">
+                  <p className="text-sm font-semibold text-[#213555]">
                     Risk-focused solutions
                   </p>
                   <p className="mt-1 text-xs text-slate-500">
@@ -290,10 +284,10 @@ export default function ServicesPage() {
       </section>
 
       {/* INTRODUCTION */}
-      <section className="border-y border-slate-100 bg-slate-50/70 px-6 py-20 md:px-10 md:py-24">
+      <section className="border-y border-slate-100 bg-[#F1EDE7] px-6 py-20 md:px-10 md:py-24">
         <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-2 md:items-center">
           <div>
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[2px] text-blue-600">
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[2px] text-[#C94A2E]">
               What We Do
             </p>
 
@@ -332,7 +326,7 @@ export default function ServicesPage() {
             transition={{ duration: 0.6 }}
             className="mb-16 max-w-2xl"
           >
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[2px] text-blue-600">
+            <p className="mb-4 text-xs font-semibold uppercase tracking-[2px] text-[#C94A2E]">
               What We Offer
             </p>
 
@@ -361,7 +355,7 @@ export default function ServicesPage() {
                     duration: 0.5,
                     delay: (index % 3) * 0.1,
                   }}
-                  className="group scroll-mt-28 overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl hover:shadow-slate-900/10"
+                  className="group scroll-mt-28 overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-[#C94A2E]/30 hover:shadow-xl hover:shadow-slate-900/10"
                 >
                   {/* SERVICE IMAGE */}
                   <div className="relative h-56 overflow-hidden">
@@ -372,24 +366,24 @@ export default function ServicesPage() {
                       className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                     />
 
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/70 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#213555]/70 to-transparent" />
 
                     <span className="absolute bottom-5 left-6 text-sm font-semibold text-white">
                       {service.number} / 06
                     </span>
 
-                    <div className="absolute right-5 top-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-blue-600 shadow-lg">
+                    <div className="absolute right-5 top-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#C94A2E] shadow-lg">
                       <Icon size={23} />
                     </div>
                   </div>
 
                   {/* SERVICE CONTENT */}
                   <div className="p-7">
-                    <h3 className="text-xl font-semibold tracking-tight text-[#0F172A]">
+                    <h3 className="text-xl font-semibold tracking-tight text-[#213555]">
                       {service.title}
                     </h3>
 
-                    <p className="mt-2 text-sm font-medium text-blue-600">
+                    <p className="mt-2 text-sm font-medium text-[#C94A2E]">
                       {service.subtitle}
                     </p>
 
@@ -407,7 +401,7 @@ export default function ServicesPage() {
                         >
                           <CheckCircle2
                             size={17}
-                            className="mt-0.5 shrink-0 text-blue-600"
+                            className="mt-0.5 shrink-0 text-[#C94A2E]"
                           />
                           {feature}
                         </li>
@@ -417,7 +411,7 @@ export default function ServicesPage() {
                     {/* SERVICE PAGE LINK */}
                     <Link
                       href={service.href}
-                      className="inline-flex items-center gap-2 text-sm font-semibold text-[#0F172A] transition group-hover:text-blue-600"
+                      className="inline-flex items-center gap-2 text-sm font-semibold text-[#213555] transition group-hover:text-[#C94A2E]"
                     >
                       {service.id === "customer-due-diligence"
                         ? "Explore Service"
@@ -437,7 +431,7 @@ export default function ServicesPage() {
       </section>
 
       {/* APPROACH SECTION */}
-      <section className="bg-[#0F172A] px-6 py-24 md:px-10 md:py-28">
+      <section className="bg-[#213555] px-6 py-24 md:px-10 md:py-28">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <motion.div
@@ -447,7 +441,7 @@ export default function ServicesPage() {
               variants={fadeUp}
               transition={{ duration: 0.6 }}
             >
-              <p className="mb-5 text-xs font-semibold uppercase tracking-[2px] text-blue-400">
+              <p className="mb-5 text-xs font-semibold uppercase tracking-[2px] text-[#C94A2E]">
                 Our Approach
               </p>
 
@@ -455,7 +449,7 @@ export default function ServicesPage() {
                 Compliance should work for your business.
               </h2>
 
-              <p className="mt-7 max-w-lg text-base leading-8 text-slate-400">
+              <p className="mt-7 max-w-lg text-base leading-8 text-slate-300">
                 Every organisation has different operations, customers and
                 risk exposures. We focus on practical solutions that help
                 bring clarity to your compliance responsibilities.
@@ -463,7 +457,7 @@ export default function ServicesPage() {
 
               <Link
                 href="/about"
-                className="mt-9 inline-flex items-center gap-2 text-sm font-semibold text-blue-400 transition hover:text-white"
+                className="mt-9 inline-flex items-center gap-2 text-sm font-semibold text-white transition hover:text-[#C94A2E]"
               >
                 Learn More About Us
                 <ArrowRight size={17} />
@@ -481,9 +475,9 @@ export default function ServicesPage() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.5, delay: index * 0.1 }}
-                    className="rounded-2xl border border-white/10 bg-white/[0.04] p-7 transition duration-300 hover:border-blue-400/40 hover:bg-white/[0.07]"
+                    className="rounded-2xl border border-white/10 bg-white/[0.04] p-7 transition duration-300 hover:border-[#C94A2E]/40 hover:bg-white/[0.07]"
                   >
-                    <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl bg-blue-600/15 text-blue-400">
+                    <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl bg-[#C94A2E]/15 text-[#C94A2E]">
                       <Icon size={23} />
                     </div>
 
@@ -491,7 +485,7 @@ export default function ServicesPage() {
                       {benefit.title}
                     </h3>
 
-                    <p className="mt-3 text-sm leading-7 text-slate-400">
+                    <p className="mt-3 text-sm leading-7 text-slate-300">
                       {benefit.description}
                     </p>
                   </motion.div>
@@ -514,19 +508,19 @@ export default function ServicesPage() {
           >
             <div className="h-[350px] overflow-hidden rounded-3xl sm:h-[460px]">
               <img
-                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=90"
+                src="images/home/alm.jpg"
                 alt="Business professionals collaborating"
                 loading="lazy"
                 className="h-full w-full object-cover"
               />
             </div>
 
-            <div className="absolute -bottom-6 right-5 rounded-2xl bg-blue-600 p-5 text-white shadow-xl sm:right-8 sm:p-7">
+            <div className="absolute -bottom-6 right-5 rounded-2xl bg-[#C94A2E] p-5 text-white shadow-xl sm:right-8 sm:p-7">
               <ShieldCheck size={30} />
               <p className="mt-3 text-lg font-semibold">
                 Compliance first
               </p>
-              <p className="mt-1 text-xs text-blue-100">
+              <p className="mt-1 text-xs text-white/80">
                 A practical approach to risk
               </p>
             </div>
@@ -539,7 +533,7 @@ export default function ServicesPage() {
             transition={{ duration: 0.7 }}
             className="pt-5 lg:pl-6"
           >
-            <p className="text-xs font-semibold uppercase tracking-[2px] text-blue-600">
+            <p className="text-xs font-semibold uppercase tracking-[2px] text-[#C94A2E]">
               Working Together
             </p>
 
@@ -560,7 +554,7 @@ export default function ServicesPage() {
 
             <Link
               href="/about"
-              className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-blue-600 transition hover:text-blue-800"
+              className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-[#C94A2E] transition hover:opacity-75"
             >
               Discover Our Approach
               <ArrowUpRight size={18} />
@@ -572,11 +566,11 @@ export default function ServicesPage() {
       {/* FINAL SECTION */}
       <section className="px-6 pb-28 pt-10 md:px-10 md:pb-32">
         <div className="mx-auto max-w-4xl text-center">
-          <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-blue-600">
+          <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#C94A2E]/10 text-[#C94A2E]">
             <ShieldCheck size={29} />
           </div>
 
-          <p className="mb-4 text-xs font-semibold uppercase tracking-[2px] text-blue-600">
+          <p className="mb-4 text-xs font-semibold uppercase tracking-[2px] text-[#C94A2E]">
             A Structured Approach
           </p>
 
@@ -592,7 +586,7 @@ export default function ServicesPage() {
 
           <Link
             href="/contact"
-            className="mt-9 inline-flex items-center gap-3 rounded-full bg-blue-600 px-8 py-4 text-sm font-semibold text-white transition hover:bg-blue-700"
+            className="mt-9 inline-flex items-center gap-3 rounded-full bg-[#C94A2E] px-8 py-4 text-sm font-semibold text-white transition hover:opacity-90"
           >
             Contact Our Team
             <ArrowUpRight size={17} />
