@@ -27,7 +27,7 @@ const services = [
     subtitle: "Know your customers. Manage your risk.",
     href: "/services/customer-due-diligence",
     image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=85",
+      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=85",
     description:
       "Build a clear understanding of your customers through structured identity checks, background reviews and risk-based due diligence processes.",
     icon: ShieldCheck,

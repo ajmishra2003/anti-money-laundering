@@ -135,7 +135,7 @@ export default function AboutPage() {
           className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=85&w=2000&auto=format&fit=crop')",
+              "url('images/about/hero.jpg')",
           }}
         />
 
@@ -290,7 +290,7 @@ export default function AboutPage() {
                   className="h-[420px] bg-cover bg-center md:h-[560px]"
                   style={{
                     backgroundImage:
-                      "url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=85&w=1200&auto=format&fit=crop')",
+                      "url('images/about/apporach.jpg')",
                   }}
                 />
               </div>
