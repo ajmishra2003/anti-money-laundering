@@ -378,9 +378,9 @@ export default function ContactPage() {
                 <X size={19} />
               </button>
 
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#C94A2E]/10 text-[#C94A2E]">
-                <CheckCircle2 size={34} />
-              </div>
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-green-100 text-green-600">
+  <             CheckCircle2 size={34} />
+               </div>
 
               <h3 className="mt-6 text-2xl font-semibold text-[#213555]">
                 Thank you!
