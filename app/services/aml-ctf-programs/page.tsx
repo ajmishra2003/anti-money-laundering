@@ -173,18 +173,21 @@ export default function AMLCTFProgramsPage() {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-3 rounded-lg bg-[#C94A2E] px-6 py-4 text-sm font-semibold text-white transition hover:opacity-90"
+                className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
               >
                 Discuss Your Requirements
-                <ArrowRight size={18} />
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
-
               <Link
                 href="#program-components"
-                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-6 py-4 text-sm font-semibold text-[#213555] transition hover:border-[#C94A2E] hover:text-[#C94A2E]"
+                className="inline-flex items-center gap-3 rounded-full border border-secondary/20 bg-white px-7 py-4 text-sm font-semibold text-secondary transition hover:border-primary hover:text-primary"
               >
                 Explore Program Components
+                <ArrowUpRight size={17} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
+
+
+              
             </div>
 
             <div className="mt-12 grid max-w-lg grid-cols-2 gap-6 border-t border-slate-200 pt-7">
@@ -399,14 +402,14 @@ export default function AMLCTFProgramsPage() {
                 exposures. We focus on developing a framework that reflects
                 your business and supports its compliance responsibilities.
               </p>
-
               <Link
                 href="/contact"
-                className="mt-9 inline-flex items-center gap-3 rounded-lg bg-[#C94A2E] px-6 py-4 text-sm font-semibold text-white transition hover:opacity-90"
+                className="mt-6 group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
               >
                 Discuss Your AML/CTF Program
-                <ArrowRight size={18} />
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
+              
             </motion.div>
 
             <div className="grid gap-4 sm:grid-cols-2">

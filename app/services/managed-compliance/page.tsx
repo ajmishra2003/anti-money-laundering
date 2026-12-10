@@ -128,19 +128,22 @@ export default function ManagedCompliancePage() {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-3 rounded-lg bg-[#C94A2E] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#A83C25]"
+                className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
               >
                 Discuss Managed Compliance
-                <ArrowUpRight size={18} />
-              </Link>
 
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+              </Link>
               <Link
                 href="#managed-services"
-                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-7 py-4 text-sm font-semibold text-[#213555] transition hover:border-[#C94A2E] hover:text-[#C94A2E]"
+                className="inline-flex items-center gap-3 rounded-full border border-secondary/20 bg-white px-7 py-4 text-sm font-semibold text-secondary transition hover:border-primary hover:text-primary"
               >
                 Explore Our Services
-                <ArrowRight size={17} />
+                <ArrowUpRight size={17} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
+
+
+              
             </div>
 
             <div className="mt-12 grid max-w-lg grid-cols-2 gap-6 border-t border-slate-200 pt-7">

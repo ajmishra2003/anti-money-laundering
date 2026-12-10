@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { ArrowUpRight } from "lucide-react";
 import {
   ArrowRight,
   ShieldCheck,
@@ -104,19 +105,21 @@ export default function CustomerDueDiligencePage() {
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-3 rounded-lg bg-[#C94A2E] px-6 py-4 text-sm font-semibold text-white transition hover:bg-[#A83C25]"
-              >
-                Discuss Your Requirements
-                <ArrowRight size={18} />
-              </Link>
 
               <Link
+                href="/contact"
+                className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
+              >
+                Discuss Your Requirements
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+              </Link>
+  
+  <Link
                 href="#our-services"
-                className="inline-flex items-center gap-2 rounded-lg border border-slate-200 px-6 py-4 text-sm font-semibold text-[#213555] transition hover:border-[#C94A2E] hover:text-[#C94A2E]"
+                className="inline-flex items-center gap-3 rounded-full border border-secondary/20 bg-white px-7 py-4 text-sm font-semibold text-secondary transition hover:border-primary hover:text-primary"
               >
                 Explore Our Services
+                <ArrowUpRight size={17} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
             </div>
 
@@ -306,13 +309,14 @@ export default function CustomerDueDiligencePage() {
               AML/CTF framework.
             </p>
 
-            <Link
-              href="/contact"
-              className="mt-9 inline-flex items-center gap-3 rounded-lg bg-[#C94A2E] px-6 py-4 text-sm font-semibold text-white transition hover:bg-[#A83C25]"
-            >
-              Talk to Our Team
-              <ArrowRight size={18} />
-            </Link>
+
+              <Link href="/contact"
+                className=" mt-5 group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
+              >
+                Talk to our team
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+              </Link>
+
           </motion.div>
 
           <div className="grid gap-4 sm:grid-cols-2">
