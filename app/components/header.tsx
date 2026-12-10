@@ -60,13 +60,13 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-[#213555]/10 bg-[#FAF9F6]/95 backdrop-blur-xl">
-      <div className="mx-auto flex h-[82px] max-w-7xl items-center justify-between px-6 lg:px-10">
+      <div className="mx-auto flex h-[82px] max-w-7xl items-center justify-between px-6 lg:px-0">
 
         {/* LOGO */}
         <Link
           href="/"
           onClick={closeMenu}
-          className="flex shrink-0 items-center gap-2"
+          className="flex shrink-0 items-center gap-0"
         >
           <div className="leading-tight">
             <span className="block text-xl font-bold tracking-tight text-[#213555]">
@@ -149,16 +149,15 @@ export default function Header() {
 
         {/* DESKTOP CTA */}
         <div className="hidden lg:block">
-          <Link
-            href="/contact"
-            className="group inline-flex items-center gap-2 rounded-full bg-[#C94A2E] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#A83C25]"
-          >
-            Get in Touch
-            <ArrowUpRight
-              size={16}
-              className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-            />
-          </Link>
+           <div className="hidden lg:block">
+           <Link
+                href="/contact"
+                className="group inline-flex items-center gap-1 rounded-full bg-primary px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
+              >
+                Get in touch
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+              </Link>
+        </div>
         </div>
 
         {/* MOBILE MENU BUTTON */}
@@ -254,8 +253,8 @@ export default function Header() {
           <Link
             href="/contact"
             onClick={closeMenu}
-            className="mt-5 flex items-center justify-center gap-2 rounded-full bg-[#C94A2E] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#A83C25]"
-          >
+            className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
+              >
             Get in Touch
             <ArrowUpRight size={16} />
           </Link>

@@ -1,6 +1,6 @@
 
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 export default function CTA() {
   return (
@@ -45,16 +45,13 @@ export default function CTA() {
 
         {/* BUTTON */}
         <div className="mt-8 flex justify-center">
-          <Link
-            href="/contact"
-            className="group inline-flex items-center gap-4 rounded-full bg-[#C94A2E] px-7 py-3.5 text-sm font-semibold text-white shadow-xl shadow-[#213555]/30 transition duration-300 hover:-translate-y-1 hover:bg-[#A83C25]"
-          >
-            Get in touch
-
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition-transform duration-300 group-hover:translate-x-1">
-              <ArrowRight size={18} />
-            </span>
-          </Link>
+           <Link
+                href="/contact"
+                className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
+              >
+                Talk to our team
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+              </Link>
         </div>
 
       </div>

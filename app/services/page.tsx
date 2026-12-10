@@ -550,11 +550,11 @@ export default function ServicesPage() {
             </p>
 
             <Link
-              href="/about"
-              className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-[#C94A2E] transition hover:opacity-75"
+              href="/services"
+              className="mt-8 inline-flex items-center gap-3 bg-pri border-primary pb-2 text-sm font-semibold text-primary transition-all hover:gap-5"
             >
               Discover Our Approach
-              <ArrowUpRight size={18} />
+              <ArrowRight size={17} />
             </Link>
           </motion.div>
         </div>
@@ -582,12 +582,12 @@ export default function ServicesPage() {
           </p>
 
           <Link
-            href="/contact"
-            className="mt-9 inline-flex items-center gap-3 rounded-full bg-[#C94A2E] px-8 py-4 text-sm font-semibold text-white transition hover:opacity-90"
-          >
-            Contact Our Team
-            <ArrowUpRight size={17} />
-          </Link>
+                href="/contact"
+                className="mt-6 group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
+              >
+                Contact Our Team
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+              </Link>
         </div>
       </section>
     </main>

@@ -651,12 +651,14 @@ export default function Home() {
               workflows to make your day-to-day processes easier to manage.
             </p>
 
-            <Link
-              href="/contact"
-              className="mt-8 inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white transition hover:bg-primary-hover"
-            >
-              Discuss your requirements <ArrowRight size={18} />
-            </Link>
+            
+             <Link
+                href="/contact"
+                className="mt-8 group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
+              >
+                Discuss your requirements
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+              </Link>
           </div>
 
           <div className="relative overflow-hidden rounded-[2rem] bg-secondary p-5 shadow-2xl shadow-secondary/15 md:p-8">
@@ -733,9 +735,12 @@ export default function Home() {
               Find answers to common questions about AML/CTF compliance
               and the support available.
             </p>
-
-            <Link href="/contact" className="mt-8 inline-flex items-center gap-2 font-semibold text-primary">
-              Ask us a question <ArrowRight size={18} />
+       <Link
+              href="/services"
+              className="mt-8 inline-flex items-center gap-3 bg-pri border-primary pb-2 text-sm font-semibold text-primary transition-all hover:gap-5"
+            >
+              Ask us a question
+              <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
             </Link>
           </div>
 

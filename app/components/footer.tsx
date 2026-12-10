@@ -39,14 +39,12 @@ export default function Footer() {
             </div>
 
             <div className="lg:justify-self-end">
-              <Link
+             <Link
                 href="/contact"
-                className="group inline-flex items-center gap-4 rounded-full bg-[#C94A2E] px-7 py-5 text-sm font-semibold text-white shadow-lg shadow-[#213555]/30 transition duration-300 hover:-translate-y-1 hover:bg-[#A83C25]"
+                className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
               >
                 Talk to our team
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition group-hover:translate-x-1">
-                  <ArrowUpRight size={19} />
-                </span>
+                <ArrowUpRight size={18} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
 
               <p className="mt-5 text-sm text-slate-300/70">
