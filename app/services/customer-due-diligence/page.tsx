@@ -17,6 +17,7 @@ import {
   Fingerprint,
   LockKeyhole,
 } from "lucide-react";
+import CTA from "@/app/components/cta";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 25 },
@@ -423,7 +424,7 @@ export default function CustomerDueDiligencePage() {
           </motion.div>
         </div>
       </section>
-
+<CTA /> 
     </main>
   );
 }

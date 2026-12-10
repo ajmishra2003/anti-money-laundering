@@ -2,6 +2,7 @@
 "use client";
 
 import Link from "next/link";
+import cta from "../components/cta";
 import { motion } from "framer-motion";
 import {
   ArrowRight,
@@ -15,6 +16,7 @@ import {
   FileCheck2,
   Building2,
 } from "lucide-react";
+import CTA from "../components/cta";
 
 const values = [
   {
@@ -509,7 +511,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-
+    <CTA />
     </main>
   );
 }

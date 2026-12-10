@@ -21,6 +21,7 @@ import {
   TrendingUp,
   Scale,
 } from "lucide-react";
+import CTA from "@/app/components/cta";
 
 const assessmentAreas = [
   {
@@ -482,7 +483,7 @@ export default function RiskAssessmentPage() {
           </motion.div>
         </div>
       </section>
-
+      <CTA />
     </main>
   );
 }

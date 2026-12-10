@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Footer from "./components/footer";
-import Cta from "./components/cta";
 import Header from "./components/header";
 
 
@@ -33,7 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">
           {children}
         </main>
-      <Cta />
+      
 
         <Footer />
       </body>

@@ -1,8 +1,9 @@
 
 "use client";
 
-import { useState, type FormEvent } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { useState, useEffect, type FormEvent } from "react";
+import { createPortal } from "react-dom";
+import { motion } from "framer-motion";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -27,18 +28,36 @@ const services = [
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const closePopup = () => {
+    setSubmitted(false);
+  };
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
+    if (loading) return;
+
+    const form = e.currentTarget;
+
     setLoading(true);
 
-    // Demo submission. Connect your API/email service here.
-    await new Promise((resolve) => setTimeout(resolve, 600));
+    try {
+      // Demo submission. Connect your API/email service here.
+      await new Promise((resolve) => setTimeout(resolve, 600));
 
-    setLoading(false);
-    setSubmitted(true);
-    e.currentTarget.reset();
+      form.reset();
+      setSubmitted(true);
+    } catch (error) {
+      console.error("Form submission failed:", error);
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -55,6 +74,7 @@ export default function ContactPage() {
           >
             <div className="mb-4 flex items-center gap-3">
               <span className="h-[2px] w-8 bg-[#C94A2E]" />
+
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C94A2E]">
                 Contact Us
               </span>
@@ -133,7 +153,7 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* EMAIL & PHONE */}
+              {/* EMAIL AND PHONE */}
               <div className="grid gap-3 sm:grid-cols-2">
                 <div>
                   <label className="mb-1.5 block text-sm font-medium">
@@ -217,12 +237,12 @@ export default function ContactPage() {
                 />
               </div>
 
-              {/* SUBMIT */}
+              {/* SUBMIT BUTTON */}
               <div className="pt-1">
                 <button
                   type="submit"
                   disabled={loading}
-                  className="group inline-flex w-full items-center justify-center gap-3 rounded-lg bg-[#C94A2E] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#A83C25] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+                  className="group inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#C94A2E] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#A83C25] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
                 >
                   {loading ? "Submitting..." : "Send Message"}
 
@@ -351,38 +371,40 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* THANK YOU POPUP */}
-      <AnimatePresence>
-        {submitted && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center bg-[#17243B]/65 px-5 backdrop-blur-sm"
-            onClick={() => setSubmitted(false)}
+      {/* THANK YOU POPUP - OUTSIDE THE FORM */}
+      {mounted &&
+        submitted &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-[99999] flex items-center justify-center bg-[#17243B]/65 px-5 backdrop-blur-sm"
+            onClick={closePopup}
           >
-            <motion.div
-              initial={{ opacity: 0, y: 25, scale: 0.96 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, y: 15, scale: 0.97 }}
-              transition={{ duration: 0.3 }}
-              onClick={(e) => e.stopPropagation()}
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="thank-you-title"
               className="relative w-full max-w-md rounded-2xl bg-white p-8 text-center shadow-2xl sm:p-10"
+              onClick={(e) => e.stopPropagation()}
             >
+              {/* CLOSE BUTTON */}
               <button
                 type="button"
-                onClick={() => setSubmitted(false)}
+                onClick={closePopup}
                 aria-label="Close popup"
                 className="absolute right-5 top-5 rounded-full p-2 text-[#64748B] transition hover:bg-[#F1F5F9] hover:text-[#213555]"
               >
                 <X size={19} />
               </button>
 
+              {/* GREEN SUCCESS ICON */}
               <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-green-100 text-green-600">
-  <             CheckCircle2 size={34} />
-               </div>
+                <CheckCircle2 size={34} />
+              </div>
 
-              <h3 className="mt-6 text-2xl font-semibold text-[#213555]">
+              <h3
+                id="thank-you-title"
+                className="mt-6 text-2xl font-semibold text-[#213555]"
+              >
                 Thank you!
               </h3>
 
@@ -391,19 +413,19 @@ export default function ContactPage() {
                 you reaching out and look forward to connecting with you.
               </p>
 
+              {/* BACK TO WEBSITE BUTTON */}
               <button
                 type="button"
-                onClick={() => setSubmitted(false)}
+                onClick={closePopup}
                 className="mt-7 inline-flex items-center justify-center gap-2 rounded-lg bg-[#C94A2E] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#A83C25]"
               >
                 Back to website
                 <ArrowRight size={16} />
               </button>
-            </motion.div>
-          </motion.div>
+            </div>
+          </div>,
+          document.body
         )}
-      </AnimatePresence>
-
     </main>
   );
 }

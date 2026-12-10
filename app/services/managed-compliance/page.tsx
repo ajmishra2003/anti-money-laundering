@@ -14,6 +14,7 @@ import {
   RefreshCw,
   Headset,
 } from "lucide-react";
+import CTA from "@/app/components/cta";
 
 const services = [
   {
@@ -382,6 +383,7 @@ export default function ManagedCompliancePage() {
           </div>
         </div>
       </section>
+      <CTA />
     </main>
   );
 }

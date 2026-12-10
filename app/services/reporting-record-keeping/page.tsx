@@ -15,6 +15,7 @@ import {
   FolderOpen,
   FileCheck,
 } from "lucide-react";
+import CTA from "@/app/components/cta";
 
 const records = [
   {
@@ -379,6 +380,7 @@ export default function ReportingRecordKeepingPage() {
           </div>
         </div>
       </section>
+      <CTA  />
     </main>
   );
 }

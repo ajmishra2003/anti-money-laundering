@@ -3,6 +3,8 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
+import cta from "../components/cta";
+
 import {
   ShieldCheck,
   Search,
@@ -18,6 +20,7 @@ import {
   Building2,
   LockKeyhole,
 } from "lucide-react";
+import CTA from "../components/cta";
 
 const services = [
   {
@@ -590,6 +593,8 @@ export default function ServicesPage() {
               </Link>
         </div>
       </section>
+
+      <CTA />
     </main>
   );
 }

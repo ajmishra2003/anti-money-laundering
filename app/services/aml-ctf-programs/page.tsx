@@ -17,6 +17,7 @@ import {
   Target,
   LockKeyhole,
 } from "lucide-react";
+import CTA from "@/app/components/cta";
 
 const programComponents = [
   {
@@ -506,7 +507,7 @@ export default function AMLCTFProgramsPage() {
           </motion.div>
         </div>
       </section>
-
+     <CTA />
     </main>
   );
 }

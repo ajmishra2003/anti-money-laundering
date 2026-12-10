@@ -19,6 +19,7 @@ import {
   FileSearch,
   ScanSearch,
 } from "lucide-react";
+import CTA from "@/app/components/cta";
 
 const screeningServices = [
   {
@@ -456,7 +457,7 @@ export default function ScreeningVerificationPage() {
           </motion.div>
         </div>
       </section>
-
+    <CTA />
     </main>
   );
 }

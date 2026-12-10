@@ -5,6 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
+import cta from "./components/cta";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -27,6 +28,7 @@ import {
   Landmark,
   ScanSearch,
 } from "lucide-react";
+import CTA from "./components/cta";
 
 export default function Home() {
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
@@ -786,7 +788,7 @@ export default function Home() {
 
         </div>
       </section>
-
+      <CTA />
     </main>
   );
 }
