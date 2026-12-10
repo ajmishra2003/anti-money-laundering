@@ -2,410 +2,408 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
   Mail,
-  Phone,
-  Clock,
-  CheckCircle2,
+  Clock3,
   ShieldCheck,
+  CheckCircle2,
+  X,
 } from "lucide-react";
 
-const fadeUp = {
-  hidden: { opacity: 0, y: 25 },
-  visible: { opacity: 1, y: 0 },
-};
+const services = [
+  "Customer Due Diligence",
+  "Screening & Verification",
+  "Risk Assessment",
+  "AML/CTF Programs",
+  "Reporting & Record Keeping",
+  "Managed Compliance Support",
+  "Other Enquiry",
+];
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+
+    setLoading(true);
+
+    // Demo submission. Connect your API/email service here.
+    await new Promise((resolve) => setTimeout(resolve, 600));
+
+    setLoading(false);
     setSubmitted(true);
+    e.currentTarget.reset();
   };
 
   return (
-    <main className="overflow-hidden bg-[#FAF9F6] text-[#213555]">
+    <main className="min-h-screen bg-[#FAF9F6] text-[#213555]">
 
-      {/* HERO SECTION */}
-      <section className="px-5 pb-16 pt-24 sm:px-8 sm:pb-20 sm:pt-28 md:px-10 md:pt-32">
+      {/* HERO */}
+      <section className="px-5 pb-9 pt-14 sm:px-8 lg:px-12 lg:pt-16">
         <div className="mx-auto max-w-7xl">
           <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={{
-              hidden: {},
-              visible: {
-                transition: { staggerChildren: 0.15 },
-              },
-            }}
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="max-w-3xl"
           >
-            <motion.span
-              variants={fadeUp}
-              className="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#C94A2E]"
-            >
-              <span className="h-px w-8 bg-[#C94A2E]" />
-              Contact Us
-            </motion.span>
-
-            <motion.h1
-              variants={fadeUp}
-              className="mt-8 max-w-5xl text-[clamp(2.7rem,7vw,5.8rem)] font-semibold leading-[1.08] tracking-[-0.045em]"
-            >
-              Let &apos;s start a
-              <span className="block text-[#C94A2E]">
-                conversation.
+            <div className="mb-4 flex items-center gap-3">
+              <span className="h-[2px] w-8 bg-[#C94A2E]" />
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C94A2E]">
+                Contact Us
               </span>
-            </motion.h1>
+            </div>
 
-            <motion.div
-              variants={fadeUp}
-              className="mt-9 flex flex-col gap-6 border-t border-slate-200 pt-7 md:flex-row md:items-end md:justify-between"
-            >
-              <p className="max-w-2xl text-sm leading-8 text-slate-600 sm:text-base md:text-lg">
-                Have questions about your AML/CTF compliance requirements?
-                Get in touch with our team and let &apos;s discuss how we can
-                support your business.
+            <h1 className="text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl lg:text-[56px]">
+              Let's make compliance
+              <span className="text-[#C94A2E]"> simpler.</span>
+            </h1>
+
+            <p className="mt-4 max-w-xl text-base leading-7 text-[#475569] sm:text-lg">
+              Have a question or need support with your compliance
+              requirements? Our team is ready to help you find the
+              right solution.
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* CONTACT CONTENT */}
+      <section className="px-5 pb-16 sm:px-8 lg:px-12">
+        <div className="mx-auto grid max-w-7xl overflow-hidden rounded-2xl border border-[#E7E3DC] bg-white lg:grid-cols-[1.5fr_0.85fr]">
+
+          {/* CONTACT FORM */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="p-5 sm:p-7 lg:p-8"
+          >
+            <div className="mb-6">
+              <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-[#C94A2E]">
+                Send an enquiry
               </p>
 
-              <Link
-                href="/about"
-                className="group inline-flex w-fit shrink-0 items-center gap-3 text-sm font-semibold transition-colors hover:text-[#C94A2E]"
+              <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+                How can we help?
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-[#64748B]">
+                Complete the form below and we'll get back to you.
+              </p>
+            </div>
+
+            <form onSubmit={handleSubmit} className="space-y-3">
+
+              {/* NAME */}
+              <div className="grid gap-3 sm:grid-cols-2">
+                <div>
+                  <label className="mb-1.5 block text-sm font-medium">
+                    First name <span className="text-[#C94A2E]">*</span>
+                  </label>
+
+                  <input
+                    required
+                    name="firstName"
+                    type="text"
+                    placeholder="Your first name"
+                    className="w-full rounded-lg border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2.5 text-sm outline-none transition focus:border-[#C94A2E] focus:bg-white"
+                  />
+                </div>
+
+                <div>
+                  <label className="mb-1.5 block text-sm font-medium">
+                    Last name <span className="text-[#C94A2E]">*</span>
+                  </label>
+
+                  <input
+                    required
+                    name="lastName"
+                    type="text"
+                    placeholder="Your last name"
+                    className="w-full rounded-lg border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2.5 text-sm outline-none transition focus:border-[#C94A2E] focus:bg-white"
+                  />
+                </div>
+              </div>
+
+              {/* EMAIL & PHONE */}
+              <div className="grid gap-3 sm:grid-cols-2">
+                <div>
+                  <label className="mb-1.5 block text-sm font-medium">
+                    Email address <span className="text-[#C94A2E]">*</span>
+                  </label>
+
+                  <input
+                    required
+                    name="email"
+                    type="email"
+                    placeholder="name@company.com"
+                    className="w-full rounded-lg border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2.5 text-sm outline-none transition focus:border-[#C94A2E] focus:bg-white"
+                  />
+                </div>
+
+                <div>
+                  <label className="mb-1.5 block text-sm font-medium">
+                    Phone number
+                  </label>
+
+                  <input
+                    name="phone"
+                    type="tel"
+                    placeholder="+61"
+                    className="w-full rounded-lg border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2.5 text-sm outline-none transition focus:border-[#C94A2E] focus:bg-white"
+                  />
+                </div>
+              </div>
+
+              {/* COMPANY */}
+              <div>
+                <label className="mb-1.5 block text-sm font-medium">
+                  Company name
+                </label>
+
+                <input
+                  name="company"
+                  type="text"
+                  placeholder="Your company"
+                  className="w-full rounded-lg border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2.5 text-sm outline-none transition focus:border-[#C94A2E] focus:bg-white"
+                />
+              </div>
+
+              {/* SERVICE */}
+              <div>
+                <label className="mb-1.5 block text-sm font-medium">
+                  Service you're interested in{" "}
+                  <span className="text-[#C94A2E]">*</span>
+                </label>
+
+                <select
+                  required
+                  name="service"
+                  defaultValue=""
+                  className="w-full rounded-lg border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2.5 text-sm text-[#475569] outline-none transition focus:border-[#C94A2E] focus:bg-white"
+                >
+                  <option value="" disabled>
+                    Select a service
+                  </option>
+
+                  {services.map((service) => (
+                    <option key={service} value={service}>
+                      {service}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              {/* MESSAGE */}
+              <div>
+                <label className="mb-1.5 block text-sm font-medium">
+                  Your message <span className="text-[#C94A2E]">*</span>
+                </label>
+
+                <textarea
+                  required
+                  name="message"
+                  rows={3}
+                  placeholder="Tell us a little about your requirements..."
+                  className="w-full resize-none rounded-lg border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2.5 text-sm outline-none transition focus:border-[#C94A2E] focus:bg-white"
+                />
+              </div>
+
+              {/* SUBMIT */}
+              <div className="pt-1">
+                <button
+                  type="submit"
+                  disabled={loading}
+                  className="group inline-flex w-full items-center justify-center gap-3 rounded-lg bg-[#C94A2E] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#A83C25] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+                >
+                  {loading ? "Submitting..." : "Send Message"}
+
+                  <ArrowRight
+                    size={17}
+                    className="transition-transform group-hover:translate-x-1"
+                  />
+                </button>
+              </div>
+
+              <p className="text-xs leading-5 text-[#94A3B8]">
+                Your information will only be used to respond to your enquiry.
+              </p>
+            </form>
+          </motion.div>
+
+          {/* CONTACT INFORMATION */}
+          <motion.aside
+            initial={{ opacity: 0, x: 20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative overflow-hidden bg-[#213555] p-7 text-white sm:p-9 lg:p-10"
+          >
+            <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full border border-white/10" />
+            <div className="absolute -right-10 -top-10 h-44 w-44 rounded-full border border-white/10" />
+
+            <div className="relative z-10">
+              <div className="mb-7 flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-[#F2A18E]">
+                <ShieldCheck size={25} />
+              </div>
+
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#F2A18E]">
+                Get in touch
+              </p>
+
+              <h2 className="mt-3 text-3xl font-semibold leading-tight">
+                Let's start a conversation.
+              </h2>
+
+              <p className="mt-4 text-sm leading-7 text-white/65">
+                Whether you're exploring our services or need help with an
+                existing compliance challenge, we'd love to hear from you.
+              </p>
+
+              <div className="my-8 h-px bg-white/15" />
+
+              <div className="space-y-6">
+
+                {/* EMAIL */}
+                <div className="flex gap-4">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#F2A18E]">
+                    <Mail size={18} />
+                  </div>
+
+                  <div>
+                    <p className="text-xs text-white/50">Email us</p>
+
+                    <a
+                      href="mailto:info@amlsoftserve.com.au"
+                      className="mt-1 inline-block text-sm font-medium transition hover:text-[#F2A18E]"
+                    >
+                      info@amlsoftserve.com.au
+                    </a>
+                  </div>
+                </div>
+
+                {/* BUSINESS HOURS */}
+                <div className="flex gap-4">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#F2A18E]">
+                    <Clock3 size={18} />
+                  </div>
+
+                  <div>
+                    <p className="text-xs text-white/50">Business hours</p>
+
+                    <p className="mt-1 text-sm font-medium">
+                      Monday – Friday
+                    </p>
+
+                    <p className="mt-1 text-xs leading-5 text-white/55">
+                      Get in touch and we'll respond as soon as possible.
+                    </p>
+                  </div>
+                </div>
+
+                {/* COMMITMENT */}
+                <div className="flex gap-4">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#F2A18E]">
+                    <ShieldCheck size={18} />
+                  </div>
+
+                  <div>
+                    <p className="text-xs text-white/50">Our commitment</p>
+
+                    <p className="mt-1 text-sm font-medium">
+                      Practical compliance support
+                    </p>
+
+                    <p className="mt-1 text-xs leading-5 text-white/55">
+                      Clear guidance. Reliable support. Smarter processes.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-9 border-t border-white/15 pt-6">
+                <p className="text-sm text-white/60">
+                  Explore our services
+                </p>
+
+                <Link
+                  href="/services"
+                  className="group mt-3 inline-flex items-center gap-2 text-sm font-semibold text-[#F2A18E] transition hover:text-white"
+                >
+                  View all services
+
+                  <ArrowUpRight
+                    size={16}
+                    className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
+                  />
+                </Link>
+              </div>
+            </div>
+          </motion.aside>
+        </div>
+      </section>
+
+      {/* THANK YOU POPUP */}
+      <AnimatePresence>
+        {submitted && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-[#17243B]/65 px-5 backdrop-blur-sm"
+            onClick={() => setSubmitted(false)}
+          >
+            <motion.div
+              initial={{ opacity: 0, y: 25, scale: 0.96 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: 15, scale: 0.97 }}
+              transition={{ duration: 0.3 }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-md rounded-2xl bg-white p-8 text-center shadow-2xl sm:p-10"
+            >
+              <button
+                type="button"
+                onClick={() => setSubmitted(false)}
+                aria-label="Close popup"
+                className="absolute right-5 top-5 rounded-full p-2 text-[#64748B] transition hover:bg-[#F1F5F9] hover:text-[#213555]"
               >
-                Learn about us
-                <span className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 transition-all group-hover:border-[#C94A2E] group-hover:bg-[#C94A2E] group-hover:text-white">
-                  <ArrowUpRight size={18} />
-                </span>
-              </Link>
+                <X size={19} />
+              </button>
+
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#C94A2E]/10 text-[#C94A2E]">
+                <CheckCircle2 size={34} />
+              </div>
+
+              <h3 className="mt-6 text-2xl font-semibold text-[#213555]">
+                Thank you!
+              </h3>
+
+              <p className="mt-3 text-sm leading-7 text-[#64748B]">
+                Your enquiry has been submitted successfully. We appreciate
+                you reaching out and look forward to connecting with you.
+              </p>
+
+              <button
+                type="button"
+                onClick={() => setSubmitted(false)}
+                className="mt-7 inline-flex items-center justify-center gap-2 rounded-lg bg-[#C94A2E] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#A83C25]"
+              >
+                Back to website
+                <ArrowRight size={16} />
+              </button>
             </motion.div>
           </motion.div>
-        </div>
-      </section>
+        )}
+      </AnimatePresence>
 
-      {/* CONTACT MAIN SECTION */}
-      <section className="bg-[#F1EDE7] px-5 py-16 sm:px-8 md:px-10 md:py-24">
-        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-12 lg:gap-16">
-
-          {/* LEFT CONTACT INFORMATION */}
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            variants={fadeUp}
-            className="lg:col-span-5"
-          >
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C94A2E]">
-              Get in touch
-            </span>
-
-            <h2 className="mt-6 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl md:text-5xl">
-              We &apos;re here to help you move forward.
-            </h2>
-
-            <p className="mt-6 max-w-md text-sm leading-8 text-slate-600 sm:text-base">
-              Whether you &apos;re looking for guidance, have a question or want
-              to explore our services, we&apos;d love to hear from you.
-            </p>
-
-            {/* Contact Details */}
-            <div className="mt-10 space-y-4">
-
-              <a
-                href="mailto:info@amlsoftserve.com.au"
-                className="group flex items-start gap-5 rounded-xl border border-slate-200 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#C94A2E]/40 hover:shadow-lg"
-              >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#C94A2E]/10 text-[#C94A2E]">
-                  <Mail size={21} />
-                </div>
-
-                <div>
-                  <p className="text-sm font-semibold">Email us</p>
-                  <p className="mt-1 break-all text-sm text-slate-500">
-                    info@amlsoftserve.com.au
-                  </p>
-                </div>
-
-                <ArrowUpRight
-                  size={18}
-                  className="ml-auto text-slate-400 transition-colors group-hover:text-[#C94A2E]"
-                />
-              </a>
-
-              <a
-                href="tel:+61000000000"
-                className="group flex items-start gap-5 rounded-xl border border-slate-200 bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#C94A2E]/40 hover:shadow-lg"
-              >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#C94A2E]/10 text-[#C94A2E]">
-                  <Phone size={21} />
-                </div>
-
-                <div>
-                  <p className="text-sm font-semibold">Call us</p>
-                  <p className="mt-1 text-sm text-slate-500">
-                    +61 000 000 000
-                  </p>
-                </div>
-
-                <ArrowUpRight
-                  size={18}
-                  className="ml-auto text-slate-400 transition-colors group-hover:text-[#C94A2E]"
-                />
-              </a>
-
-              <div className="flex items-start gap-5 rounded-xl border border-slate-200 bg-white p-5">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#C94A2E]/10 text-[#C94A2E]">
-                  <Clock size={21} />
-                </div>
-
-                <div>
-                  <p className="text-sm font-semibold">Business hours</p>
-                  <p className="mt-1 text-sm leading-6 text-slate-500">
-                    Monday – Friday
-                    <br />
-                    Business hours (AEST)
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Small Note */}
-            <div className="mt-8 flex items-start gap-3">
-              <ShieldCheck
-                size={21}
-                className="mt-0.5 shrink-0 text-[#C94A2E]"
-              />
-              <p className="text-xs leading-6 text-slate-500">
-                Your enquiry will be treated professionally and handled
-                with care.
-              </p>
-            </div>
-          </motion.div>
-
-          {/* RIGHT CONTACT FORM */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.7 }}
-            className="lg:col-span-7"
-          >
-            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 md:p-10">
-
-              <div className="mb-8">
-                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C94A2E]">
-                  Send an enquiry
-                </span>
-
-                <h2 className="mt-4 text-2xl font-semibold tracking-tight">
-                  Tell us how we can help.
-                </h2>
-
-                <p className="mt-3 text-sm leading-7 text-slate-500">
-                  Fill out the form below and we&apos;ll be in touch.
-                </p>
-              </div>
-
-              {submitted ? (
-                <div className="flex min-h-[350px] flex-col items-center justify-center text-center">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[#C94A2E]/10 text-[#C94A2E]">
-                    <CheckCircle2 size={34} />
-                  </div>
-
-                  <h3 className="mt-6 text-2xl font-semibold">
-                    Thank you for your enquiry!
-                  </h3>
-
-                  <p className="mt-3 max-w-sm text-sm leading-7 text-slate-500">
-                    Your demo form has been submitted successfully.
-                    This is a preview only; no information has been sent.
-                  </p>
-
-                  <button
-                    onClick={() => setSubmitted(false)}
-                    className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#C94A2E] hover:gap-3"
-                  >
-                    Submit another enquiry
-                    <ArrowRight size={17} />
-                  </button>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-6">
-
-                  {/* Name */}
-                  <div className="grid gap-6 sm:grid-cols-2">
-                    <div>
-                      <label
-                        htmlFor="firstName"
-                        className="mb-2 block text-sm font-semibold"
-                      >
-                        First name *
-                      </label>
-
-                      <input
-                        id="firstName"
-                        name="firstName"
-                        type="text"
-                        required
-                        placeholder="Enter your first name"
-                        className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
-                      />
-                    </div>
-
-                    <div>
-                      <label
-                        htmlFor="lastName"
-                        className="mb-2 block text-sm font-semibold"
-                      >
-                        Last name *
-                      </label>
-
-                      <input
-                        id="lastName"
-                        name="lastName"
-                        type="text"
-                        required
-                        placeholder="Enter your last name"
-                        className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
-                      />
-                    </div>
-                  </div>
-
-                  {/* Email and Phone */}
-                  <div className="grid gap-6 sm:grid-cols-2">
-                    <div>
-                      <label
-                        htmlFor="email"
-                        className="mb-2 block text-sm font-semibold"
-                      >
-                        Email address *
-                      </label>
-
-                      <input
-                        id="email"
-                        name="email"
-                        type="email"
-                        required
-                        placeholder="you@example.com"
-                        className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
-                      />
-                    </div>
-
-                    <div>
-                      <label
-                        htmlFor="phone"
-                        className="mb-2 block text-sm font-semibold"
-                      >
-                        Phone number
-                      </label>
-
-                      <input
-                        id="phone"
-                        name="phone"
-                        type="tel"
-                        placeholder="+61 000 000 000"
-                        className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
-                      />
-                    </div>
-                  </div>
-
-                  {/* Company */}
-                  <div>
-                    <label
-                      htmlFor="company"
-                      className="mb-2 block text-sm font-semibold"
-                    >
-                      Company name
-                    </label>
-
-                    <input
-                      id="company"
-                      name="company"
-                      type="text"
-                      placeholder="Your company name"
-                      className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
-                    />
-                  </div>
-
-                  {/* Service */}
-                  <div>
-                    <label
-                      htmlFor="service"
-                      className="mb-2 block text-sm font-semibold"
-                    >
-                      How can we help? *
-                    </label>
-
-                    <select
-                      id="service"
-                      name="service"
-                      required
-                      defaultValue=""
-                      className="w-full rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm text-slate-600 outline-none transition-all focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
-                    >
-                      <option value="" disabled>
-                        Select a service
-                      </option>
-                      <option value="aml-compliance">
-                        AML/CTF Compliance
-                      </option>
-                      <option value="risk-assessment">
-                        Risk Assessment
-                      </option>
-                      <option value="compliance-framework">
-                        Compliance Framework
-                      </option>
-                      <option value="consultation">
-                        General Consultation
-                      </option>
-                      <option value="other">Other</option>
-                    </select>
-                  </div>
-
-                  {/* Message */}
-                  <div>
-                    <label
-                      htmlFor="message"
-                      className="mb-2 block text-sm font-semibold"
-                    >
-                      Your message *
-                    </label>
-
-                    <textarea
-                      id="message"
-                      name="message"
-                      required
-                      rows={5}
-                      placeholder="Tell us a little about your requirements..."
-                      className="w-full resize-none rounded-lg border border-slate-200 bg-[#FAF9F6] px-4 py-3.5 text-sm outline-none transition-all placeholder:text-slate-400 focus:border-[#C94A2E] focus:bg-white focus:ring-4 focus:ring-[#C94A2E]/10"
-                    />
-                  </div>
-
-                  {/* Submit */}
-                  <button
-                    type="submit"
-                    className="group flex w-full items-center justify-center gap-3 rounded-full bg-[#C94A2E] px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-[#C94A2E]/20 transition-all duration-300 hover:-translate-y-1 hover:opacity-90 sm:w-fit"
-                  >
-                    Send enquiry
-                    <ArrowRight
-                      size={18}
-                      className="transition-transform group-hover:translate-x-1"
-                    />
-                  </button>
-
-                  <p className="text-xs leading-6 text-slate-400">
-                    This is a demonstration form. It does not send or store
-                    your information.
-                  </p>
-
-                </form>
-              )}
-            </div>
-          </motion.div>
-        </div>
-      </section>
     </main>
   );
 }
